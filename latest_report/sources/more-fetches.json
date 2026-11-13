@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://www.olx.ua/uk/nedvizhimost/doma/prodazha-domov/ternopol/",
+    "checkedAt": "2026-11-13T07:20:13.892Z",
+    "status": 403,
+    "finalUrl": "https://www.olx.ua/uk/nedvizhimost/doma/prodazha-domov/ternopol/",
+    "id": "extra-4cb7ecf568c51070",
+    "file": "sources/extra-4cb7ecf568c51070.html"
+  },
+  {
+    "url": "https://www.olx.ua/uk/nedvizhimost/zemlya/prodazha-zemli/ternopol/",
+    "checkedAt": "2026-11-13T07:20:13.891Z",
+    "status": 403,
+    "finalUrl": "https://www.olx.ua/uk/nedvizhimost/zemlya/prodazha-zemli/ternopol/",
+    "id": "extra-2888c94757fa677a",
+    "file": "sources/extra-2888c94757fa677a.html"
+  },
+  {
+    "url": "https://svitbudov.com/r/357611687/",
+    "checkedAt": "2026-11-13T07:20:13.893Z",
+    "error": "TypeError: fetch failed"
+  },
+  {
+    "url": "https://svitbudov.com/r/127498/",
+    "checkedAt": "2026-11-13T07:20:13.893Z",
+    "error": "TypeError: fetch failed"
+  },
+  {
+    "url": "https://svitbudov.com/r/119559454/",
+    "checkedAt": "2026-11-13T07:20:13.893Z",
+    "error": "TypeError: fetch failed"
+  },
+  {
+    "url": "https://svitbudov.com/r/300996054/",
+    "checkedAt": "2026-11-13T07:20:13.892Z",
+    "error": "TypeError: fetch failed"
+  }
+]
