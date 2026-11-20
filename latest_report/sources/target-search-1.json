@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://dom.ria.com/uk/prodazha-uchastkov/ternopol-pod-zastroyku-rayon-novyi-svet/",
+        "title": "Купити ділянку під забудову в районі Новий світ, Тернопіль",
+        "description": "· Перевірено 17 чер. Продається земельна ділянка 4.5 соток у Тернопільській області, цена: 76500 $ - фото 1 ... 43 000 $ 7 167 $ за сотку. вул. Новий Світ.",
+        "position": 1,
+        "source": "web"
+      },
+      {
+        "url": "https://svitbudov.com/prodazh-zemelni-dilianky/ternopil/",
+        "title": "Купити ділянку в Тернополі - Продаж земельної ділянки",
+        "description": "# Купити ділянку в Тернополі\nЗемельна ділянка 4,54 сотки розташована у приватному секторі м.Тернопіль, неподалік центру.\n\n43 000 $6 соток",
+        "position": 2,
+        "source": "web"
+      },
+      {
+        "url": "https://dom.ria.com/uk/prodazha-uchastkov/ternopol-pod-zastroyku-prigorod-petrykov/?page=5",
+        "title": "Купити ділянку під забудову в Петриків, Тернопіль | DIM.RIA. Стр 5",
+        "description": "43 000 $ 7 167 $ за сотку. вул. Новий Світ · Новий світ · Тернопіль. 6 соток ... Основні характеристики об'єкта:Площа: за документами (приватизована) 4.5 сотки, ...",
+        "position": 3,
+        "source": "web"
+      },
+      {
+        "url": "https://ua.m2bomber.com/house-sell/ternopolskaa-oblast-20-72525?page=18",
+        "title": "Купити приватний будинок, котедж - Тернопільська область ...",
+        "description": "Продаж 2 поверхового таунхауса з ділянкою на 4.5 сотки, 170 кв. м, 3 кімнати, на вул ...",
+        "position": 4,
+        "source": "web"
+      }
+    ],
+    "tools": []
+  },
+  "id": "01a1f7d4-6395-746e-9bc0-ddf2197b6022",
+  "creditsUsed": 2,
+  "agent_hints": [
+    "All 4 web results are excerpts only (#1 \"https://dom.ria.com/uk/prodazha-uchastkov/ternopol-pod-zastroyku-rayon-novyi-svet/\", #2 \"https://svitbudov.com/prodazh-zemelni-dilianky/ternopil/\", #3 \"https://dom.ria.com/uk/prodazha-uchastkov/ternopol-pod-zastroyku-prigorod-petrykov/?page=5\" and 1 more). If you need more than an excerpt, use firecrawl_scrape with {\"url\":\"<one of these URLs>\",\"formats\":[\"markdown\"]}. Retrieve only needed pages; do not re-scrape results that already contain the required content."
+  ],
+  "conversationId": "fabc570e-7ecb-81b8-8c86-8ee69b81c868"
+}

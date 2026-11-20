@@ -1,0 +1,75 @@
+{
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://lider.org.ua/",
+        "title": "Агенція нерухомості ЛІДЕР м. Тернопіль",
+        "description": "Продаж–купівля квартир, кімнат, будинків, котеджів, дач, земельних та дачних ділянок в Тернополі та околицях міста. Повний спектр ріелторських послуг при ...",
+        "position": 1,
+        "source": "web"
+      },
+      {
+        "url": "https://liderestate.com.ua/uk/houses/search",
+        "title": "Результати пошуку - Агентство нерухомості Lider Estate",
+        "description": "Продам будинок. 5. 140 м. 6 сот. 2 500 $/м. Детальніше. Продам будинок, 140 м2, без внутрішніх робіт. Сторожниця, Ужгородський район. Продам 2-поверховий ...",
+        "position": 2,
+        "source": "web"
+      },
+      {
+        "url": "https://mls.te.ua/listing.aspx?aptype=1",
+        "title": "Купити будинок в Тернополі - Продаж квартир в місті ...",
+        "description": "Два будинки - сира ковобудова та старенька але житлова хатина на одній ділянці площею 32сот. Озеряни, Бучацький район, Тернопільська область, Україна.",
+        "position": 3,
+        "source": "web"
+      },
+      {
+        "url": "https://dom.ria.com/uk/agency-28303.html",
+        "title": "АГЕНЦІЯ НЕРУХОМОСТІ «ЛІДЕР» – Агентство нерухомості в Тернополі",
+        "description": "Продаж частини будинку, Тернопіль, р‑н. Старий парк, Рудницького Михайла вулиця, буд. 13. $ грн. 154.7 м² 3 поверхи 3 сотки.",
+        "position": 4,
+        "source": "web"
+      },
+      {
+        "url": "https://lun.ua/sale/ternopil/houses?srsltid=AYCX9vLTZJWmLGsxJcdgKFpJjl5bt8EXLqnbhRDRDL1aaXs8Vw5wAGrJ",
+        "title": "Купити будинок Тернопіль, продаж приватних будинків",
+        "description": "Зручний вибір нерухомості на ЛУН: всі оголошення про продаж приватних будинків Тернопіль з фото, ціною, площею земельної ділянки.",
+        "position": 5,
+        "source": "web"
+      }
+    ],
+    "tools": [
+      {
+        "provider": "zillow-com",
+        "capability": "properties/building",
+        "description": "Details and unit availability for one building URL from rental_search (is_building = true). Single homes and units use rental."
+      },
+      {
+        "provider": "zillow-com",
+        "capability": "properties/rental",
+        "description": "Details for one rental identified by zpid or /homedetails/ URL from rental_search (is_building = false). For apartment communities use building."
+      },
+      {
+        "provider": "zillow-com",
+        "capability": "properties/price_history",
+        "description": "Public listing and sale price events, timestamps and changes."
+      },
+      {
+        "provider": "zillow-com",
+        "capability": "properties/map",
+        "description": "Property/building clusters in a small map viewport (at most 0.1 degrees per axis). Each card carries only what Zillow's safelisted map document returns: zpid, url, status, price, currency, tax_assessed_value, coordinates, provider_listing_id and community/subdivision. Call property with the zpid for beds, baths, areas, home type, photos and the street address."
+      },
+      {
+        "provider": "zillow-com",
+        "capability": "properties/property",
+        "description": "Property facts, original photos, price/tax history, schools and nearby homes; optionally fetch scores and valuation data in the same session."
+      }
+    ]
+  },
+  "id": "01a1f7d1-2295-7291-afce-5cc5d3b75a4e",
+  "creditsUsed": 2,
+  "agent_hints": [
+    "All 5 web results are excerpts only (#1 \"https://lider.org.ua/\", #2 \"https://liderestate.com.ua/uk/houses/search\", #3 \"https://mls.te.ua/listing.aspx?aptype=1\" and 2 more). If you need more than an excerpt, use firecrawl_scrape with {\"url\":\"<one of these URLs>\",\"formats\":[\"markdown\"]}. Retrieve only needed pages; do not re-scrape results that already contain the required content."
+  ],
+  "conversationId": "fabc570e-7ecb-81b8-8c86-8ee69b81c868"
+}

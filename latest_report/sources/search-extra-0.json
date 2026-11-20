@@ -1,0 +1,80 @@
+{
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://dom.ria.com/uk/prodazha-domov/ternopol-ul-festyvalnaia/",
+        "title": "Продаж будинків вулиця Фестивальна, Тернопіль",
+        "description": "Продаж будинків вулиця Фестивальна, Тернопіль ; 740 $ за м² · 223 м² · Торг можливий ; 750 $ за м² · 220 м² · Оперативний показ. Престижний район ; 753 $ за м² · 219 м².",
+        "position": 1,
+        "source": "web"
+      },
+      {
+        "url": "https://uk.wikipedia.org/wiki/%D0%92%D1%83%D0%BB%D0%B8%D1%86%D1%8F_%D0%A4%D0%B5%D1%81%D1%82%D0%B8%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0_(%D0%A2%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D1%96%D0%BB%D1%8C)",
+        "title": "Вулиця Фестивальна (Тернопіль)",
+        "description": "вулиця в мікрорайоні «Березовиця» міста Тернополя. На вулиці розташовані приватні будинки.",
+        "position": 2,
+        "source": "web"
+      },
+      {
+        "url": "https://findly.com.ua/properties/444704",
+        "title": "вул. Фестивальна, 22, Тернопіль, ID 444704",
+        "description": "Площа будинку складає 222 м², він двоповерховий і має 6 кімнат. На першому поверсі розміщені коридор, кухня, простора вітальня, санвузол, ...",
+        "position": 3,
+        "source": "web"
+      },
+      {
+        "url": "https://maps.visicom.ua/c/25.6077,49.52115,17/f/STR3KDYJOXL5?lang=uk",
+        "title": "Тернопіль, вул. Фестивальна - Візіком карти",
+        "description": "вул. Фестивальна. Тернопіль. Маршрут. Загальна дистанція. У зворотньому напрямку; Покращити маршрут; Показати початковий маршрут. Стеження.",
+        "position": 4,
+        "source": "web"
+      },
+      {
+        "url": "https://doba.ua/ukr/ternopol/869519396.html",
+        "title": "3-кімнатна квартира подобово у Тернополі, вул. Фестивальна, 21",
+        "description": "3-кімнатна квартира V.I.P. рівня з новим дизайнерським євроремонтом недалеко від центру міста. Індивідуальне опалення (гаряча вода), чиста постіль та рушники.",
+        "position": 5,
+        "source": "web"
+      }
+    ],
+    "tools": [
+      {
+        "provider": "zillow-com",
+        "capability": "properties/building",
+        "description": "Details and unit availability for one building URL from rental_search (is_building = true). Single homes and units use rental."
+      },
+      {
+        "provider": "wikipedia",
+        "capability": "articles/lookup",
+        "description": "Read the current revision of a Wikipedia (or sister-project) article by exact title: full wikitext (or HTML with body), abstract, categories, redirects, connected Wikidata QID, license, and revision credibility signals. Use structured-contents instead when you want infobox fields, sections or references already parsed. From https://de.wikipedia.org/wiki/Berlin pass name `Berlin` and project `dewiki`. Not a search: titles must match exactly."
+      },
+      {
+        "provider": "wikipedia",
+        "capability": "articles/structured-contents",
+        "description": "Read a Wikipedia article pre-parsed into JSON: one-line description, abstract, infobox fields, sections as paragraphs and lists with links, references and tables. Best for extracting facts such as a person's birth date or a city's population without parsing HTML. Beta upstream, with the most complete coverage on en, de, fr, es, pt, it, nl, cy and id Wikipedia. Exact title, as for articles/lookup."
+      },
+      {
+        "provider": "wikipedia",
+        "capability": "reference/languages",
+        "description": "List the language codes Wikimedia projects use, with names and writing direction, to choose the language option or build a project identifier. Codes are two or three letters, sometimes with a suffix (zh-yue). Free."
+      },
+      {
+        "provider": "wikipedia",
+        "capability": "reference/projects",
+        "description": "List the Wikimedia projects available for lookup, to find the project identifier for a language and project type, such as `ptwiki` for Portuguese Wikipedia or `frwiktionary`. Free."
+      },
+      {
+        "provider": "wikipedia",
+        "capability": "wikidata/item",
+        "description": "Read a Wikidata item by QID: labels, descriptions and aliases in every language, all statements (property values with qualifiers and references) and links to its article on each wiki. Use for structured facts such as dates, identifiers and relationships, or to find an entity's article title in another language through sitelinks. Beta upstream; a very large item can fail."
+      }
+    ]
+  },
+  "id": "01a1f7d1-2357-75c4-bf8d-8e901aada3cd",
+  "creditsUsed": 2,
+  "agent_hints": [
+    "All 5 web results are excerpts only (#1 \"https://dom.ria.com/uk/prodazha-domov/ternopol-ul-festyvalnaia/\", #2 \"https://uk.wikipedia.org/wiki/%D0%92%D1%83%D0%BB%D0%B8%D1%86%D1%8F_%D0%A4%D0%B5%D1%81%D1%82%D0%B8%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0_(%D0%A2%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D1%96%D0%BB%D1%8C)\", #3 \"https://findly.com.ua/properties/444704\" and 2 more). If you need more than an excerpt, use firecrawl_scrape with {\"url\":\"<one of these URLs>\",\"formats\":[\"markdown\"]}. Retrieve only needed pages; do not re-scrape results that already contain the required content."
+  ],
+  "conversationId": "fabc570e-7ecb-81b8-8c86-8ee69b81c868"
+}

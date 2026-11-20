@@ -1,0 +1,63 @@
+{
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://www.olx.ua/d/uk/obyavlenie/prodazh-zemelno-dlyanki-pd-zhitlovu-zabudovu-ploscha-31-39-sotki-ID11hhXS.html?srsltid=AYCX9vJ6_X-WS5tYinFiKamlwib1N6fsKO6mn7pbAbritXMZoBSgiw6u",
+        "title": "Продаж земельної ділянки під житлову забудову, площа 31.39 ...",
+        "description": "Продаються три земельні ділянки загальною площею 31,39 сотих. ... Продаж земельної ділянки 18 сотих, Велика Березовиця (Тернопіль) ... Продаж земельної ділянки 3 ...",
+        "position": 1,
+        "source": "web"
+      },
+      {
+        "url": "https://svitbudov.com/prodazh-zemelni-dilianky/ternopil/",
+        "title": "Купити ділянку в Тернополі - Продаж земельної ділянки",
+        "description": "# Купити ділянку в Тернополі\n- [Тернопіль](https://svitbudov.com/prodazh-zemelni-dilianky/ternopil/)",
+        "position": 2,
+        "source": "web"
+      },
+      {
+        "url": "https://ternopilcity.gov.ua/sesiya/rishennya-sesii/70904.html",
+        "title": "МОДУЛЬ-ТЕРНОПІЛЬ",
+        "description": "Номер рішення: 8/31/39. Автор: Віктор Кібляр. Розглянувши звернення ... ділянки площею до 0,7712га в оренду терміном на п'ять років для ...",
+        "position": 3,
+        "source": "web"
+      },
+      {
+        "url": "https://bestrealty.com.ua/realty-dilyanka-prodazh-ternopil-pyrohova-street-46336.html",
+        "title": "Продаж земельної ділянки Пирогова вул. (Шевченка) 6",
+        "description": "Продаються три земельні ділянки загальною площею 31,39 сотих. Цільове призначення — під забудову та ведення особистого селянського господарства.",
+        "position": 4,
+        "source": "web"
+      }
+    ],
+    "tools": [
+      {
+        "provider": "data-wprdc-org",
+        "capability": "building-permits/get_permit",
+        "description": "After search_permits, or when you have a Pittsburgh permit number, to see every published column."
+      },
+      {
+        "provider": "cftc",
+        "capability": "disaggregated/futures-only",
+        "description": "Physical commodities - agriculture, energy, metals - when the question is which kind of participant is positioned, not just speculator versus hedger: managed money is the fund positioning most reports quote, swap dealers carry the index-fund flow, producers and merchants are the physical hedge. Financial futures are not here; use the financial report."
+      },
+      {
+        "provider": "cftc",
+        "capability": "disaggregated/combined",
+        "description": "The disaggregated split with options included. Prefer it for crude, natural gas and gold, where a large share of managed-money exposure is held through options and the futures-only figure understates it."
+      },
+      {
+        "provider": "opendata-columbus-gov",
+        "capability": "building-permits/get_permit",
+        "description": "A permit number from search_permits, a Citizen Access page or a document, when the published columns (milestone, Census construction code, last status date, issue year) are needed."
+      }
+    ]
+  },
+  "id": "01a1f7d4-6380-74bb-be0b-8116728c37ce",
+  "creditsUsed": 2,
+  "agent_hints": [
+    "All 4 web results are excerpts only (#1 \"https://www.olx.ua/d/uk/obyavlenie/prodazh-zemelno-dlyanki-pd-zhitlovu-zabudovu-ploscha-31-39-sotki-ID11hhXS.html?srsltid=AYCX9vJ6_X-WS5tYinFiKamlwib1N6fsKO6mn7pbAbritXMZoBSgiw6u\", #2 \"https://svitbudov.com/prodazh-zemelni-dilianky/ternopil/\", #3 \"https://ternopilcity.gov.ua/sesiya/rishennya-sesii/70904.html\" and 1 more). If you need more than an excerpt, use firecrawl_scrape with {\"url\":\"<one of these URLs>\",\"formats\":[\"markdown\"]}. Retrieve only needed pages; do not re-scrape results that already contain the required content."
+  ],
+  "conversationId": "fabc570e-7ecb-81b8-8c86-8ee69b81c868"
+}

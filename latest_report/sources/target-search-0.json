@@ -1,0 +1,63 @@
+{
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://dom.ria.com/uk/prodazha-domov/ternopol-rayon-proniatyn/",
+        "title": "Продаж будинків в районі Пронятин, ​Тернопіль",
+        "description": "Продається будинок у котеджному містечку на 8 сімей Територія закрита огороджена парканом, вимощена бруківкою, є зона барбекю з бесідкою та дитячий майданчик.",
+        "position": 1,
+        "source": "web"
+      },
+      {
+        "url": "https://dom.ria.com/uk/prodazha-domov/ternopol-ul-kalynovaia/",
+        "title": "Продаж будинків вулиця Калинова, Тернопіль",
+        "description": "БУДИНОК, ДЕ Є МІСЦЕ ДЛЯ ВСІЄЇ РОДИНИ ️ ТЕРНОПІЛЬ, МІКРОРАЙОН ПРОНЯТИН Про будинок: ️ площа - 420 м; ️ 3 повноцінні поверхи; ️ на кожному поверсі є 3-4 ...",
+        "position": 2,
+        "source": "web"
+      },
+      {
+        "url": "https://dom.ria.com/uk/prodazha-domov/ternopol/?page=3",
+        "title": "Продаж будинків в Тернополі — сторінка 3",
+        "description": "БУДИНОК, ДЕ Є МІСЦЕ ДЛЯ ВСІЄЇ РОДИНИ ️ ТЕРНОПІЛЬ, МІКРОРАЙОН ПРОНЯТИН Про будинок: ️ площа - 420 м; ️ 3 повноцінні поверхи; ️ на кожному поверсі є 3-4 ...",
+        "position": 3,
+        "source": "web"
+      },
+      {
+        "url": "https://dom.ria.com/uk/prodazha-domov/ternopol-prigorod-petrykov/?page=6",
+        "title": "Продаж будинків в Петриків, ​Тернопіль — сторінка 6",
+        "description": "Пронятин · Тернопіль. 4 кімнати. 147 м². 3 сотки. 2 поверхи. Вигідна ціна. Оперативний показ. Біля лісу. Продаю будинок · Опубліковано 16 лип. · Перевірено 16 ...",
+        "position": 4,
+        "source": "web"
+      }
+    ],
+    "tools": [
+      {
+        "provider": "zillow-com",
+        "capability": "properties/rental",
+        "description": "Details for one rental identified by zpid or /homedetails/ URL from rental_search (is_building = false). For apartment communities use building."
+      },
+      {
+        "provider": "zillow-com",
+        "capability": "properties/rental_search",
+        "description": "Discovery of rentals by area and filters; pass next_cursor back as cursor for later pages. Use rental for one listing and building for one apartment community."
+      },
+      {
+        "provider": "redfin-com",
+        "capability": "properties/rental",
+        "description": "Read primary rental identity, rent, beds, baths, area, description and source attribution. Requires a current For rent listing; excludes nearby for-sale recommendations."
+      },
+      {
+        "provider": "trip-com",
+        "capability": "hotels/hotels",
+        "description": "List featured hotel profiles from a known city directory. Curated directory content, not dated availability search; marketing prices are omitted."
+      }
+    ]
+  },
+  "id": "01a1f7d4-6385-732e-ad2f-4e570b05f53a",
+  "creditsUsed": 2,
+  "agent_hints": [
+    "All 4 web results are excerpts only (#1 \"https://dom.ria.com/uk/prodazha-domov/ternopol-rayon-proniatyn/\", #2 \"https://dom.ria.com/uk/prodazha-domov/ternopol-ul-kalynovaia/\", #3 \"https://dom.ria.com/uk/prodazha-domov/ternopol/?page=3\" and 1 more). If you need more than an excerpt, use firecrawl_scrape with {\"url\":\"<one of these URLs>\",\"formats\":[\"markdown\"]}. Retrieve only needed pages; do not re-scrape results that already contain the required content."
+  ],
+  "conversationId": "fabc570e-7ecb-81b8-8c86-8ee69b81c868"
+}
