@@ -55,6 +55,9 @@ def rowhtml(r):
  if r.get('duplicates'):details+='<p><b>Зіставлення дублікатів.</b> '+E(r['duplicates'])+'</p>'
  if r.get('cadastreLinks'):details+='<p><b>Кадастрові сторінки.</b> '+cadastrelinks(r)+'<br><span class="small">'+E(r.get('cadastreNote','Сторінка довідкова. Перед угодою потрібні актуальні офіційні витяги та перевірка всіх ділянок, що входять у продаж.'))+'</span></p>'
  elif r.get('cadastreNote'):details+='<p><b>Кадастрова прив’язка.</b> '+E(r['cadastreNote'])+'</p>'
+ satellite_evidence=r.get('satelliteEvidence',{})
+ if satellite_evidence.get('image'):
+  details+='<figure><a href="'+E(satellite_evidence['image'])+'" target="_blank" rel="noopener"><img loading="lazy" style="max-width:100%;width:620px;height:auto" src="'+E(satellite_evidence['image'])+'" alt="Супутниковий огляд: '+E(r['address'])+'"></a><figcaption class="small">'+E(satellite_evidence.get('caption',''))+'</figcaption></figure>'
  details+='<div class="gallery">'+''.join('<a href="'+E(u)+'" target="_blank" rel="noopener"><img loading="lazy" src="'+E(u)+'" alt="'+E(r['address'])+' · фото '+str(j+1)+'"><span>'+str(j+1)+'</span></a>' for j,u in enumerate(r.get('photos',[])))+'</div>'
  if r.get('removalBasis'):details+='<p><b>Підстава перенесення до видалених.</b> '+E(r['removalBasis'])+'</p>'
  details+='<p class="small">Дата перевірки сторінки: '+E(r.get('checkedAt',D.get('checkedAt','')))+' · Наявність оголошення не підтверджує, що будинок ще не проданий.</p>'

@@ -1,0 +1,276 @@
+{
+  "checkedAt": "2026-11-27T07:29:33.026Z",
+  "imageryDate": null,
+  "tiles": [
+    {
+      "id": "stefanyka",
+      "z": 18,
+      "x": 149724,
+      "y": 89412,
+      "dx": -1,
+      "dy": -1,
+      "pointPixel": [
+        329.68097427487373,
+        359.80153980106115
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89412/149724",
+      "status": 200,
+      "localPath": "C:/Users/andri/AppData/Local/Temp/house_search/2026-11-27_09-00-01/sources/satellite-stefanyka--1--1.jpg"
+    },
+    {
+      "id": "stefanyka",
+      "z": 18,
+      "x": 149725,
+      "y": 89412,
+      "dx": 0,
+      "dy": -1,
+      "pointPixel": [
+        329.68097427487373,
+        359.80153980106115
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89412/149725",
+      "status": 200,
+      "localPath": "C:/Users/andri/AppData/Local/Temp/house_search/2026-11-27_09-00-01/sources/satellite-stefanyka-0--1.jpg"
+    },
+    {
+      "id": "stefanyka",
+      "z": 18,
+      "x": 149726,
+      "y": 89412,
+      "dx": 1,
+      "dy": -1,
+      "pointPixel": [
+        329.68097427487373,
+        359.80153980106115
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89412/149726",
+      "status": 200,
+      "localPath": "C:/Users/andri/AppData/Local/Temp/house_search/2026-11-27_09-00-01/sources/satellite-stefanyka-1--1.jpg"
+    },
+    {
+      "id": "stefanyka",
+      "z": 18,
+      "x": 149724,
+      "y": 89413,
+      "dx": -1,
+      "dy": 0,
+      "pointPixel": [
+        329.68097427487373,
+        359.80153980106115
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149724",
+      "status": 200,
+      "localPath": "C:/Users/andri/AppData/Local/Temp/house_search/2026-11-27_09-00-01/sources/satellite-stefanyka--1-0.jpg"
+    },
+    {
+      "id": "stefanyka",
+      "z": 18,
+      "x": 149725,
+      "y": 89413,
+      "dx": 0,
+      "dy": 0,
+      "pointPixel": [
+        329.68097427487373,
+        359.80153980106115
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149725",
+      "status": 200,
+      "localPath": "C:/Users/andri/AppData/Local/Temp/house_search/2026-11-27_09-00-01/sources/satellite-stefanyka-0-0.jpg"
+    },
+    {
+      "id": "stefanyka",
+      "z": 18,
+      "x": 149726,
+      "y": 89413,
+      "dx": 1,
+      "dy": 0,
+      "pointPixel": [
+        329.68097427487373,
+        359.80153980106115
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149726",
+      "status": 200,
+      "localPath": "C:/Users/andri/AppData/Local/Temp/house_search/2026-11-27_09-00-01/sources/satellite-stefanyka-1-0.jpg"
+    },
+    {
+      "id": "stefanyka",
+      "z": 18,
+      "x": 149724,
+      "y": 89414,
+      "dx": -1,
+      "dy": 1,
+      "pointPixel": [
+        329.68097427487373,
+        359.80153980106115
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89414/149724",
+      "status": 200,
+      "localPath": "C:/Users/andri/AppData/Local/Temp/house_search/2026-11-27_09-00-01/sources/satellite-stefanyka--1-1.jpg"
+    },
+    {
+      "id": "stefanyka",
+      "z": 18,
+      "x": 149725,
+      "y": 89414,
+      "dx": 0,
+      "dy": 1,
+      "pointPixel": [
+        329.68097427487373,
+        359.80153980106115
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89414/149725",
+      "status": 200,
+      "localPath": "C:/Users/andri/AppData/Local/Temp/house_search/2026-11-27_09-00-01/sources/satellite-stefanyka-0-1.jpg"
+    },
+    {
+      "id": "stefanyka",
+      "z": 18,
+      "x": 149726,
+      "y": 89414,
+      "dx": 1,
+      "dy": 1,
+      "pointPixel": [
+        329.68097427487373,
+        359.80153980106115
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89414/149726",
+      "status": 200,
+      "localPath": "C:/Users/andri/AppData/Local/Temp/house_search/2026-11-27_09-00-01/sources/satellite-stefanyka-1-1.jpg"
+    },
+    {
+      "id": "corner",
+      "z": 18,
+      "x": 149719,
+      "y": 89457,
+      "dx": -1,
+      "dy": -1,
+      "pointPixel": [
+        422.62396927922964,
+        386.65846844390035
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89457/149719",
+      "status": 200,
+      "localPath": "C:/Users/andri/AppData/Local/Temp/house_search/2026-11-27_09-00-01/sources/satellite-corner--1--1.jpg"
+    },
+    {
+      "id": "corner",
+      "z": 18,
+      "x": 149720,
+      "y": 89457,
+      "dx": 0,
+      "dy": -1,
+      "pointPixel": [
+        422.62396927922964,
+        386.65846844390035
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89457/149720",
+      "status": 200,
+      "localPath": "C:/Users/andri/AppData/Local/Temp/house_search/2026-11-27_09-00-01/sources/satellite-corner-0--1.jpg"
+    },
+    {
+      "id": "corner",
+      "z": 18,
+      "x": 149721,
+      "y": 89457,
+      "dx": 1,
+      "dy": -1,
+      "pointPixel": [
+        422.62396927922964,
+        386.65846844390035
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89457/149721",
+      "status": 200,
+      "localPath": "C:/Users/andri/AppData/Local/Temp/house_search/2026-11-27_09-00-01/sources/satellite-corner-1--1.jpg"
+    },
+    {
+      "id": "corner",
+      "z": 18,
+      "x": 149719,
+      "y": 89458,
+      "dx": -1,
+      "dy": 0,
+      "pointPixel": [
+        422.62396927922964,
+        386.65846844390035
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89458/149719",
+      "status": 200,
+      "localPath": "C:/Users/andri/AppData/Local/Temp/house_search/2026-11-27_09-00-01/sources/satellite-corner--1-0.jpg"
+    },
+    {
+      "id": "corner",
+      "z": 18,
+      "x": 149720,
+      "y": 89458,
+      "dx": 0,
+      "dy": 0,
+      "pointPixel": [
+        422.62396927922964,
+        386.65846844390035
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89458/149720",
+      "status": 200,
+      "localPath": "C:/Users/andri/AppData/Local/Temp/house_search/2026-11-27_09-00-01/sources/satellite-corner-0-0.jpg"
+    },
+    {
+      "id": "corner",
+      "z": 18,
+      "x": 149721,
+      "y": 89458,
+      "dx": 1,
+      "dy": 0,
+      "pointPixel": [
+        422.62396927922964,
+        386.65846844390035
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89458/149721",
+      "status": 200,
+      "localPath": "C:/Users/andri/AppData/Local/Temp/house_search/2026-11-27_09-00-01/sources/satellite-corner-1-0.jpg"
+    },
+    {
+      "id": "corner",
+      "z": 18,
+      "x": 149719,
+      "y": 89459,
+      "dx": -1,
+      "dy": 1,
+      "pointPixel": [
+        422.62396927922964,
+        386.65846844390035
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89459/149719",
+      "status": 200,
+      "localPath": "C:/Users/andri/AppData/Local/Temp/house_search/2026-11-27_09-00-01/sources/satellite-corner--1-1.jpg"
+    },
+    {
+      "id": "corner",
+      "z": 18,
+      "x": 149720,
+      "y": 89459,
+      "dx": 0,
+      "dy": 1,
+      "pointPixel": [
+        422.62396927922964,
+        386.65846844390035
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89459/149720",
+      "status": 200,
+      "localPath": "C:/Users/andri/AppData/Local/Temp/house_search/2026-11-27_09-00-01/sources/satellite-corner-0-1.jpg"
+    },
+    {
+      "id": "corner",
+      "z": 18,
+      "x": 149721,
+      "y": 89459,
+      "dx": 1,
+      "dy": 1,
+      "pointPixel": [
+        422.62396927922964,
+        386.65846844390035
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89459/149721",
+      "status": 200,
+      "localPath": "C:/Users/andri/AppData/Local/Temp/house_search/2026-11-27_09-00-01/sources/satellite-corner-1-1.jpg"
+    }
+  ]
+}

@@ -1,1 +1,8 @@
-{"checkedAt":"2026-10-23T09:11:00+03:00","method":"cua.getState","apps":[],"browsers":[],"newSatelliteVerification":false,"limitation":"У цьому запуску немає підключених браузерів або нативних програм. Супутник і пішохідні маршрути не відкриті; історичні висновки зберігають власні дати."}
+{
+  "checkedAt": "2026-11-27T09:31:41+02:00",
+  "tool": "mcp__cua_repl",
+  "url": "https://www.google.com/maps/@49.551,25.623,18z/data=!3m1!1e3",
+  "result": "The browser access host is unavailable",
+  "newSatelliteReview": false,
+  "visualHtmlUiReview": false
+}

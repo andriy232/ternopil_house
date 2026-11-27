@@ -1,0 +1,27 @@
+{
+  "url": "https://kadastrova-karta.com/dilyanka/6110100000:15:002:0218",
+  "checkedAt": "2026-11-20T07:35:53.216Z",
+  "markdown": "HTTP 404 · Not Found\n\n# Сторінку не знайдено.\n\nЗа вказаною адресою нічого немає. Можливо, посилання застаріло,\nмістить помилку, або матеріал було переміщено чи видалено.\nПоверніться на головну та спробуйте ще раз.\n\n\nСтатусНе знайденоТипСторінку не зареєстрованоЩо зробитиПеревірте адресу або поверніться до карти\n\n[На головну→](https://kadastrova-karta.com/)",
+  "metadata": {
+    "title": "Ділянку не знайдено · 404 — Кадастрова карта",
+    "viewport": "initial-scale=1, width=device-width",
+    "robots": "noindex, nofollow",
+    "language": "uk",
+    "favicon": "https://kadastrova-karta.com/favicon.ico",
+    "scrapeId": "01a1f7e2-1f68-7533-bfff-7ffa40dc4ad0",
+    "sourceURL": "https://kadastrova-karta.com/dilyanka/6110100000:15:002:0218",
+    "url": "https://kadastrova-karta.com/dilyanka/6110100000:15:002:0218",
+    "statusCode": 404,
+    "error": "Not Found",
+    "contentType": "text/html; charset=UTF-8",
+    "timezone": "America/New_York",
+    "proxyUsed": "basic",
+    "indexId": "52450f55-5ab8-4e73-b1fc-7921214c021b",
+    "creditsUsed": 1,
+    "concurrencyLimited": false
+  },
+  "agent_hints": [
+    "The source page returned 404. If you need its current location or an alternative, use firecrawl_search with {\"query\":\"site:kadastrova-karta.com dilyanka 6110100000 15 002 0218\",\"sources\":[\"web\"]}. Adjust the query to the page identity from your task; this is not a transient-error retry."
+  ],
+  "conversationId": "fabc570e-7ecb-81b8-8c86-8ee69b81c868"
+}
