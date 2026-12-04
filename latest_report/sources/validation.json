@@ -1,112 +1,215 @@
 {
-  "checkedAt": "2026-10-23T09:29:46.953094+03:00",
+  "checkedAt": "2026-12-04T10:21:50.305472+02:00",
   "passed": true,
-  "checks": [
+  "errors": [],
+  "checks": {
+    "unique_ids": true,
+    "sequential_numbers": true,
+    "section_order": true,
+    "required_fields": true,
+    "no_false_qualification": true,
+    "active_house_budget": true,
+    "land_area_null": true,
+    "no_random_center_distances": true,
+    "user_priority_budget": true,
+    "permanent_exclusion": true,
+    "garden_599_not_rounded": true,
+    "stable_duplicates_one_row": true,
+    "kindergarten_refresh": true,
+    "separate_map_layers": true,
+    "baseline_untouched": true,
+    "no_local_only": true,
+    "data_assets_exist": true,
+    "index.html_exists": true,
+    "index.html_unique_html_ids": true,
+    "map.html_exists": true,
+    "map.html_unique_html_ids": true,
+    "excluded.html_exists": true,
+    "excluded.html_unique_html_ids": true,
+    "removed.html_exists": true,
+    "removed.html_unique_html_ids": true,
+    "cadastre.html_exists": true,
+    "cadastre.html_unique_html_ids": true,
+    "sources.html_exists": true,
+    "sources.html_unique_html_ids": true,
+    "report.html_exists": true,
+    "report.html_unique_html_ids": true,
+    "one_html_row_per_object": true,
+    "dead_or_unverified_details_not_clickable": true,
+    "geojson_count": true
+  },
+  "pages": [
     {
-      "check": "Однакові id відсутні",
-      "passed": true
+      "file": "index.html",
+      "bytes": 28190,
+      "propertyRows": 1
     },
     {
-      "check": "Наскрізна нумерація без повторів і пропусків",
-      "passed": true
+      "file": "map.html",
+      "bytes": 4374883,
+      "propertyRows": 0
     },
     {
-      "check": "Порядок active → excluded → removed",
-      "passed": true
+      "file": "excluded.html",
+      "bytes": 2158038,
+      "propertyRows": 167
     },
     {
-      "check": "Обов’язкові поля всіх рядків",
-      "passed": true
+      "file": "removed.html",
+      "bytes": 454904,
+      "propertyRows": 35
     },
     {
-      "check": "Неповна відповідність не запускає поштовий тригер",
-      "passed": true
+      "file": "cadastre.html",
+      "bytes": 23162,
+      "propertyRows": 0
     },
     {
-      "check": "Дорожчі за $110 000 будинки поза актуальним добором",
-      "passed": true
+      "file": "sources.html",
+      "bytes": 504931,
+      "propertyRows": 0
     },
     {
-      "check": "Земля: kind=land, area=null, призначення й мережі окремо",
-      "passed": true
-    },
-    {
-      "check": "Студинського, 6 збережено актуальним як пріоритет",
-      "passed": true
-    },
-    {
-      "check": "Глибока, 46 остаточно у відсіві",
-      "passed": true
-    },
-    {
-      "check": "Повідомлена користувачем недоступність OLX IDXuIX2 збережена",
-      "passed": true
-    },
-    {
-      "check": "Три стабільні дублікати Наливайка, 12 в одному рядку",
-      "passed": true
-    },
-    {
-      "check": "Усі локальні докази JSON існують у поточній папці",
-      "passed": true
-    },
-    {
-      "check": "Усі сім згенерованих HTML-сторінок існують",
-      "passed": true
-    },
-    {
-      "check": "Кожен об’єкт рівно один раз у своїй HTML-секції",
-      "passed": true
-    },
-    {
-      "check": "Зняті або недоступні старі URL не клікабельні на жодній сторінці",
-      "passed": true
-    },
-    {
-      "check": "Локальні HTML-посилання та фото не зламані",
-      "passed": true
-    },
-    {
-      "check": "Незалежні шари Садочки й Зупинки",
-      "passed": true
-    },
-    {
-      "check": "Панель нелокалізованих будинків присутня",
-      "passed": true
-    },
-    {
-      "check": "Локальна карта не використовує заблоковані стандартні OSM-тайли",
-      "passed": true
-    },
-    {
-      "check": "Широкий kindergartenScan актуалізований за окремими офіційними записами",
-      "passed": true
-    },
-    {
-      "check": "Садочки на карті мають офіційний запис",
-      "passed": true
-    },
-    {
-      "check": "Прямі кадастрові сторінки зберігаються у картках",
-      "passed": true
-    },
-    {
-      "check": "Markdown, зміни і GeoJSON збережені",
-      "passed": true
-    },
-    {
-      "check": "Промоцію не заблоковано local-only.json",
-      "passed": true
+      "file": "report.html",
+      "bytes": 28190,
+      "propertyRows": 1
     }
   ],
-  "errors": [],
   "counts": {
-    "active": 2,
-    "excluded": 132,
-    "removed": 9
+    "active": 1,
+    "excluded": 167,
+    "removed": 35
   },
-  "localDataReferences": 3336,
-  "remotePhotos": 19,
-  "visualBrowserCheck": "Недоступний: cua.getState повернув порожній список браузерів. HTML перевірено структурно, галереї кандидатів оглянуто через локальні контактні аркуші.",
-  "promotion": "Штатний run-daily.ps1 продовжить після завершення поточного Codex; вручну baseline/latest_report не змінені."
+  "listings": 203,
+  "newRows": 17,
+  "sectionChanges": [
+    {
+      "id": "land-lviv69",
+      "old": "removed",
+      "new": "excluded"
+    },
+    {
+      "id": "kalyna147",
+      "old": "removed",
+      "new": "excluded"
+    },
+    {
+      "id": "corner",
+      "old": "active",
+      "new": "excluded"
+    },
+    {
+      "id": "land-olx-id11zbcg",
+      "old": "excluded",
+      "new": "removed"
+    },
+    {
+      "id": "land-lviv8000",
+      "old": "excluded",
+      "new": "removed"
+    },
+    {
+      "id": "land-hai-franka17",
+      "old": "excluded",
+      "new": "removed"
+    },
+    {
+      "id": "pid-sunny-35174595",
+      "old": "excluded",
+      "new": "removed"
+    },
+    {
+      "id": "olx-duplex-931767564",
+      "old": "excluded",
+      "new": "removed"
+    },
+    {
+      "id": "kalyna120",
+      "old": "excluded",
+      "new": "removed"
+    },
+    {
+      "id": "land-kozatska1b56",
+      "old": "excluded",
+      "new": "removed"
+    },
+    {
+      "id": "zalistsi-id10wm6k",
+      "old": "excluded",
+      "new": "removed"
+    }
+  ],
+  "missingDataAssets": [],
+  "badClickableDetails": [],
+  "officialKindergartens": 61,
+  "cadastreLinks": 34,
+  "visualHtmlReview": {
+    "performed": false,
+    "reason": "Browser host unavailable; Computer Use was not approved to use Google Chrome."
+  },
+  "photoAndSatelliteReview": "sources/photo-review-current.json",
+  "promotion": "Ready for external run-daily.ps1 after successful file verification; agent did not promote or create another task.",
+  "sha256": {
+    "listings.json": "7b6c25bc8c40c5029e40f24a6b25f15bed884acdff30bb980e2e4afd5034fd35",
+    "index.html": "6c9ab33175737ed6a99ce67c91ecdbe5f310d72fab998dabc4c20f4d20c62a98",
+    "map.html": "bb716e2f9ab817573a7c99405bc82a2234bfc7c7797a780ea13bbee7513bbcf8",
+    "excluded.html": "c7728caf119c09fa81c98a7491e0306058f06afb125205a90139b6efc89b4388",
+    "removed.html": "182ddc812d9bbacf37c092957a5c512e22e426c73c351177da5cc2f8f81facc5",
+    "cadastre.html": "901faea39f7bcab9c00dc05a5abfef4bbf085b97354a69cf1211d24b51b86387",
+    "sources.html": "5bf42fbaa29b0f5b511c1e940e74ab887d7c4144fd34b841338dffc37c0b816e",
+    "report.md": "879b8e2901d57e6d23db74541ad278fadd81f977d8a730ddbf65aac41d3b9b18",
+    "houses.geojson": "f059bb2d951fabce59932bf910715e770454a919c9aad1f7ed07fa308b55c809",
+    "changes.md": "24f826bd5b141336e3de65db4e4f6b6ef834cf34af2a48d511f5fd4e8a6a75cc"
+  },
+  "finalVerificationAt": "2026-12-04T10:23:35.058942+02:00",
+  "publicationCheck": {
+    "report": "C:\\Users\\andri\\AppData\\Local\\Temp\\house_search\\2026-12-04_09-00-01\\index.html",
+    "referencesCopiedOrVerified": 4206,
+    "checkOnly": true,
+    "missing": []
+  },
+  "javascriptChecks": [
+    {
+      "page": "index.html",
+      "script": 0,
+      "passed": true,
+      "error": ""
+    },
+    {
+      "page": "map.html",
+      "script": 2,
+      "passed": true,
+      "error": ""
+    },
+    {
+      "page": "map.html",
+      "script": 3,
+      "passed": true,
+      "error": ""
+    },
+    {
+      "page": "map.html",
+      "script": 4,
+      "passed": true,
+      "error": ""
+    },
+    {
+      "page": "map.html",
+      "script": 5,
+      "passed": true,
+      "error": ""
+    },
+    {
+      "page": "excluded.html",
+      "script": 0,
+      "passed": true,
+      "error": ""
+    },
+    {
+      "page": "removed.html",
+      "script": 0,
+      "passed": true,
+      "error": ""
+    }
+  ]
 }

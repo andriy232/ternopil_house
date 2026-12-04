@@ -12,6 +12,7 @@ def fmt(v):return '—' if v is None else format(v,',').replace(',',' ') if isin
 def state_link(url,label,verified,removed=False,unverified_note='не перевірено'):
  text=E(label)
  if removed:return '<span class="muted">'+text+' — сторінку видалено</span>'
+ if not verified:return '<span class="muted">'+text+' — '+E(unverified_note)+'</span>'
  link='<a target="_blank" rel="noopener" href="'+E(url)+'">'+text+'</a>'
  return link if verified else '<span class="muted">'+link+' — '+E(unverified_note)+'</span>'
 def links(r):
@@ -39,7 +40,7 @@ def measurement(r,key,label):
 def rowhtml(r):
  num=r['number'];i=r['id'];known=r.get('numberKnown');dist='—' if r.get('centerKm') is None else '≈'+str(r['centerKm']).replace('.',',')+' км'
  price=r.get('priceLabel') or '$'+fmt(r['price'])
- thumbnail='<a href="'+E(r.get('thumbnail',''))+'" target="_blank" rel="noopener"><img loading="lazy" width="138" height="104" src="'+E(r.get('thumbnail',''))+'" alt="Фото: '+E(r['address'])+'"></a>'
+ thumbnail=('<a href="'+E(r['thumbnail'])+'" target="_blank" rel="noopener"><img loading="lazy" width="138" height="104" src="'+E(r['thumbnail'])+'" alt="Фото: '+E(r['address'])+'"></a>') if r.get('thumbnail') else '<span class="muted">Фото недоступне</span>'
  d=[('Місце',r.get('location','Номер будинку не підтверджений.')),('Заїзд',r.get('driveway','Не підтверджено за доступними ракурсами.')),('Сусіди й приватність',r.get('privacy','Повної перевірки сусідніх ділянок немає.')),('Однотипна забудова',r.get('rowHousing','Доказів відсутності щільного ряду недостатньо.')),('Стан / витрати',r.get('condition','Дивіться опис і фото; технічного огляду не було.')),('Рельєф / перехрестя',r.get('terrain','Низину та положення відносно роздоріжжя не підтверджено.'))]
  d.append(('Відступ від тротуару',r.get('setback','Наявність відступу стіни від тротуару на 1–2 м не підтверджена.')))
  d.extend([('Комісія',r.get('commission','Не встановлено.')),('Комунікації',r.get('utilities','Не встановлено.')),('Актуальність',r.get('availabilityNote','Не встановлено.')),('Супутник / дата',r.get('satelliteReview','Не перевірено.')),('Фото / дата',r.get('photoReview','Не перевірено.'))])
@@ -199,8 +200,8 @@ md+=['- '+x for x in D.get('coverageLimitations',[])]+['']
 for title,items in [('Актуальні сторінки',active),('Що відсіяно або не включено',excluded),('Видалені оголошення',removed)]:
  md+=['## '+title,'','| № / Об’єкт | Ціна | м² / сотки | Висновок і setback |','|---|---:|---|---|']
  for r in items:
-  source=next((s for s in r['sources'] if not s.get('removed') and s.get('sourceType')!='cadastre' and s.get('url')),None)
-  title='['+r['address']+']('+source['url']+')'+(' (не перевірена)' if source and not source.get('verified') else '') if source else r['address']+' (сторінка видалена)'
+  source=next((s for s in r['sources'] if not s.get('removed') and s.get('verified') and s.get('sourceType')=='detail' and s.get('url')),None)
+  title='['+r['address']+']('+source['url']+')' if source else r['address']+(' (сторінка видалена)' if r['section']=='removed' else ' (деталь не підтверджена)')
   md+=['| '+str(r['number'])+'. '+title+' | '+str(r.get('priceLabel') or '$'+fmt(r['price']))+' | '+fmt(r['area'])+' / '+fmt(r['land'])+' | '+r['reason']+' Відступ: '+r.get('setback','Не встановлено.')+' |']
  md+=['']
 md+=['[Актуальні сторінки](index.html) · [Карта](map.html) · [Відсіяно](excluded.html) · [Видалені оголошення](removed.html) · [Кадастр](cadastre.html) · [Джерела та дати](sources.html) · [Зміни](changes.md)']

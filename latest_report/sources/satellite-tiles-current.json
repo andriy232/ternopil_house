@@ -1,0 +1,131 @@
+{
+  "imageryAcquisitionDate": null,
+  "tiles": [
+    {
+      "id": "stefanyka",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89412/149724",
+      "status": 200,
+      "checkedAt": "2026-12-04T09:59:48.661097+02:00",
+      "path": "sources/satellite-stefanyka--1--1.jpg"
+    },
+    {
+      "id": "stefanyka",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89412/149725",
+      "status": 200,
+      "checkedAt": "2026-12-04T09:59:48.832166+02:00",
+      "path": "sources/satellite-stefanyka-0--1.jpg"
+    },
+    {
+      "id": "stefanyka",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89412/149726",
+      "status": 200,
+      "checkedAt": "2026-12-04T09:59:49.003990+02:00",
+      "path": "sources/satellite-stefanyka-1--1.jpg"
+    },
+    {
+      "id": "stefanyka",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149724",
+      "status": 200,
+      "checkedAt": "2026-12-04T09:59:49.176265+02:00",
+      "path": "sources/satellite-stefanyka--1-0.jpg"
+    },
+    {
+      "id": "stefanyka",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149725",
+      "status": 200,
+      "checkedAt": "2026-12-04T09:59:49.355612+02:00",
+      "path": "sources/satellite-stefanyka-0-0.jpg"
+    },
+    {
+      "id": "stefanyka",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149726",
+      "status": 200,
+      "checkedAt": "2026-12-04T09:59:49.504834+02:00",
+      "path": "sources/satellite-stefanyka-1-0.jpg"
+    },
+    {
+      "id": "stefanyka",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89414/149724",
+      "status": 200,
+      "checkedAt": "2026-12-04T09:59:49.665498+02:00",
+      "path": "sources/satellite-stefanyka--1-1.jpg"
+    },
+    {
+      "id": "stefanyka",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89414/149725",
+      "status": 200,
+      "checkedAt": "2026-12-04T09:59:49.828485+02:00",
+      "path": "sources/satellite-stefanyka-0-1.jpg"
+    },
+    {
+      "id": "stefanyka",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89414/149726",
+      "status": 200,
+      "checkedAt": "2026-12-04T09:59:50.019024+02:00",
+      "path": "sources/satellite-stefanyka-1-1.jpg"
+    },
+    {
+      "id": "corner",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89457/149719",
+      "status": 200,
+      "checkedAt": "2026-12-04T09:59:50.270012+02:00",
+      "path": "sources/satellite-corner--1--1.jpg"
+    },
+    {
+      "id": "corner",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89457/149720",
+      "status": 200,
+      "checkedAt": "2026-12-04T09:59:50.435030+02:00",
+      "path": "sources/satellite-corner-0--1.jpg"
+    },
+    {
+      "id": "corner",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89457/149721",
+      "status": 200,
+      "checkedAt": "2026-12-04T09:59:50.591946+02:00",
+      "path": "sources/satellite-corner-1--1.jpg"
+    },
+    {
+      "id": "corner",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89458/149719",
+      "status": 200,
+      "checkedAt": "2026-12-04T09:59:50.735261+02:00",
+      "path": "sources/satellite-corner--1-0.jpg"
+    },
+    {
+      "id": "corner",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89458/149720",
+      "status": 200,
+      "checkedAt": "2026-12-04T09:59:50.885230+02:00",
+      "path": "sources/satellite-corner-0-0.jpg"
+    },
+    {
+      "id": "corner",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89458/149721",
+      "status": 200,
+      "checkedAt": "2026-12-04T09:59:51.047503+02:00",
+      "path": "sources/satellite-corner-1-0.jpg"
+    },
+    {
+      "id": "corner",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89459/149719",
+      "status": 200,
+      "checkedAt": "2026-12-04T09:59:51.183053+02:00",
+      "path": "sources/satellite-corner--1-1.jpg"
+    },
+    {
+      "id": "corner",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89459/149720",
+      "status": 200,
+      "checkedAt": "2026-12-04T09:59:51.412454+02:00",
+      "path": "sources/satellite-corner-0-1.jpg"
+    },
+    {
+      "id": "corner",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89459/149721",
+      "status": 200,
+      "checkedAt": "2026-12-04T09:59:51.550745+02:00",
+      "path": "sources/satellite-corner-1-1.jpg"
+    }
+  ]
+}
