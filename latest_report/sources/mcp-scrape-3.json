@@ -1,0 +1,36 @@
+{
+  "markdown": "Пошук\n\n₴$\n\nТернопільАляскаБайківціБАМБерезовицяБілаВеликий ГлибочокВеликі ГаїГаї-ШевченківськіДружбаКанадаКутківціЛозоваНовий світОболоньПівнічнийПромисловийПронятинСонячнийСтарий ПаркСхіднийТернопільЦентрШляхтинці\n\nЛокація\n\nТернопільАляскаБайківціБАМБерезовицяБілаВеликий ГлибочокВеликі ГаїГаї-ШевченківськіДружбаКанадаКутківціЛозоваНовий світОболоньПівнічнийПромисловийПронятинСонячнийСтарий ПаркСхіднийТернопільЦентрШляхтинці\n\nБудь якийКвартираДімОфісМагазинЗемля(НФ)ЗемляГаражПриміщенняЗаводРесторанСкладиДіючий бізнесБудівля\n\nТип нерухомості\n\nБудь якийКвартираДімОфісМагазинЗемля(НФ)ЗемляГаражПриміщенняЗаводРесторанСкладиДіючий бізнесБудівля\n\nБудь які1 кімната2 кімнати3 кімнати4 і більше\n\nКімнат\n\nБудь які1 кімната2 кімнати3 кімнати4 і більше\n\nЦіна:\n\nЦіна:\n\nПлоща:\n\nОчистити фільтрПошук\n\n# Дім   Краща нерухомість Тернополя\n\nЛише актуальна нерухомість\n\nНайдено:\n\n- Фільтр\n\nСортувати:\n\nвід дешевшихвід дорожчих\n\nвід дешевших\n\nвід дешевшихвід дорожчих",
+  "metadata": {
+    "og:title": "Купити квартиру в Тернополі - Продаж квартир в місті Тернопіль  Тернопіль МЛС",
+    "description": "«МЛС Тернопіль» - Продаж без комісії. ✔ Сервіс.",
+    "og:type": "website",
+    "ogImage": "android-icon-192x192.png",
+    "viewport": "width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0",
+    "title": "\n\tКупити будинок в Тернополі - Продаж квартир в місті Тернопіль  Тернопіль МЛС»\n",
+    "ogTitle": "Купити квартиру в Тернополі - Продаж квартир в місті Тернопіль  Тернопіль МЛС",
+    "og:description": "Купити квартиру в Тернополі - Продаж квартир в місті Тернопіль  Тернопіль МЛС",
+    "ogDescription": "Купити квартиру в Тернополі - Продаж квартир в місті Тернопіль  Тернопіль МЛС",
+    "og:image": "android-icon-192x192.png",
+    "scrapeId": "01a263f5-0628-742b-bd84-65cbe72be8e4",
+    "sourceURL": "https://mls.te.ua/listing.aspx?aptype=1",
+    "url": "https://mls.te.ua/listing.aspx?aptype=1",
+    "statusCode": 200,
+    "contentType": "text/html; charset=utf-8",
+    "timezone": "America/New_York",
+    "proxyUsed": "basic",
+    "indexId": "2fb3959f-724b-4710-9116-a2e8f53de502",
+    "creditsUsed": 1,
+    "concurrencyLimited": false
+  },
+  "feedbackTool": {
+    "name": "firecrawl_feedback",
+    "when": "Optional, right after reading this page: say whether it had what you needed, and what was missing, wrong or not loaded. Firecrawl uses it to fix pages that scrape badly.",
+    "arguments": {
+      "endpoint": "scrape",
+      "jobId": "01a263f5-0628-742b-bd84-65cbe72be8e4",
+      "rating": "<good | partial | bad>",
+      "note": "<what was right, wrong or missing>"
+    }
+  },
+  "conversationId": "6b1f1d7a-77a2-8b41-b8ac-6c1e8414f0bc"
+}

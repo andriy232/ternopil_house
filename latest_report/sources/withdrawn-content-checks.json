@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-12-11T09:30:37.612277+02:00",
+  "corrections": [
+    {
+      "id": "land-lviv8000",
+      "url": "https://vison.te.ua/zem_uchastki_prodaga/ann-167124-0.html",
+      "reason": "Власний текст: такий об’єкт відсутній у базі; HTTP 200 є шаблоном зняття."
+    },
+    {
+      "id": "land-franka",
+      "url": "https://vison.te.ua/zem_uchastki_prodaga/ann-164205-1.html",
+      "reason": "Власний текст: такий об’єкт відсутній у базі; HTTP 200 є шаблоном зняття."
+    },
+    {
+      "id": "land-hai-vison168787",
+      "url": "https://vison.te.ua/zem_uchastki_prodaga/ann-168787-0.html",
+      "reason": "Власний текст: такий об’єкт відсутній у базі; HTTP 200 є шаблоном зняття."
+    },
+    {
+      "id": "land-hai-vison168787",
+      "url": "https://vison.te.ua/zem_uchastki_prodaga/ann-168786-0.html",
+      "reason": "Власний текст: такий об’єкт відсутній у базі; HTTP 200 є шаблоном зняття."
+    },
+    {
+      "id": "pid83",
+      "url": "https://vison.te.ua/doma_dachi_prodaga/ann-464300-2.html",
+      "reason": "Власний текст: такий об’єкт відсутній у базі; HTTP 200 є шаблоном зняття."
+    }
+  ],
+  "note": "Власні повідомлення зняття відокремлено від технічних 403/429/5xx."
+}

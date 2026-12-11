@@ -1,0 +1,95 @@
+{
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://rieltor.ua/ternopol/houses-sale/%D0%92%D0%B0%D1%80%D1%88%D0%B0%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9+%D0%BC%D1%96%D0%BA%D1%80%D0%BE%D1%80%D0%B0%D0%B9%D0%BE%D0%BD-n17197/",
+        "title": "Купити будинок в Тернополі, продаж приватних будинків",
+        "description": "Продаж будинку у Великих Гаях площею 229,5 м #178; на земельній ділянці 6,85 сотих.",
+        "position": 1,
+        "source": "web"
+      },
+      {
+        "url": "https://lun.ua/sale/ternopil/region-houses-ternopilskyi-district/ru?srsltid=AY6E963IeOblzC08t9me7kXskvc2aPMG7mYNErqzyu99Fm-qEacqW1g0",
+        "title": "Продажа домов Тернопольский район, Тернопольская область",
+        "description": "229 тис. €636 €/м². Садовая улица, 21. ПодгородноеТернопольский район. ПРОДАЖ ПРИВАТНОГО БУДИНКУ с. Підгородне (передмістя Тернополя) - площа: 360 кв.м - 2 ...",
+        "position": 2,
+        "source": "web"
+      },
+      {
+        "url": "https://www.spfu.gov.ua/userfiles/pdf/1-8-vidomosti-n60-976-_8350.pdf",
+        "title": "№ 60 (976) 27 липня 2016 р.",
+        "description": "Наливайка, 43, смт Верхнє Синьовидне, Сколівський р-н ... тицій станом на 01.07.2016: відновна – 229 205,00 грн; залишкова – 146 688,00.",
+        "position": 3,
+        "source": "web"
+      },
+      {
+        "url": "https://data.gov.ua/dataset/c360d1ef-4eee-4158-812f-ede20c4cc943/resource/e99e1eac-db11-44b3-b252-9e7cbdcb149d/revision/164136/download",
+        "title": "Завантажити",
+        "description": "... Наливайка, буд. 46\",\"Торги не відбулися\",\"Житлова нерухомість\",\"Черкаська ... 229,1 кв.м, за адресою: Дніпропетровська обл., м. Кривий Ріг, вул ...",
+        "position": 4,
+        "source": "web"
+      },
+      {
+        "url": "https://www.dls.gov.ua/wp-content/uploads/2021/08/%D0%97%D0%B2%D1%96%D1%82-%D0%BF%D1%80%D0%BE-%D0%B2%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0%D0%BD%D0%BD%D1%8F-%D0%A0%D1%96%D1%87%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D0%BB%D0%B0%D0%BD%D1%83-%D0%BD%D0%B0-2019-%D1%80%D1%96%D0%BA.xlsx",
+        "title": "Sheet1",
+        "description": "... 229, 227, КОМУНАЛЬНА ЛІКУВАЛЬНО-ПРОФІЛАКТИЧНА УСТАНОВА \"МІСЬКИЙ МІЖРАЙОННИЙ ... Наливайка, 17, 2 Місце провадження господарської діяльності (об\\'єкти): ...",
+        "position": 5,
+        "source": "web"
+      }
+    ],
+    "tools": [
+      {
+        "provider": "homes-co-jp",
+        "capability": "housing/get_building",
+        "description": "After search_buildings, with the building_id (or the pasted /archive/b-{id}/ URL). Use it for a building's rental history and current listings; use get_rental for one live listing's full terms."
+      },
+      {
+        "provider": "homes-co-jp",
+        "capability": "housing/search_buildings",
+        "description": "Start here to turn a Japanese address (e.g. 東京都足立区中川1丁目12-1) or a building name into an archive building_id for get_building. Page through with `page`; `open_only` keeps buildings with a current listing."
+      },
+      {
+        "provider": "homes-co-jp",
+        "capability": "housing/get_rental",
+        "description": "With a room_hash from get_building's listed_rooms or a pasted https://www.homes.co.jp/chintai/room/{hash}/ URL. A listing that has been taken down is not_found."
+      },
+      {
+        "provider": "auction-com",
+        "capability": "real-estate-auctions/search_listings",
+        "description": "Finding auction properties in an area; listing sold (closed) auctions with winning bids; locating a listing_id for get_listing, get_valuation or get_auction_status."
+      },
+      {
+        "provider": "realtor-ca",
+        "capability": "property-listings/search_listings",
+        "description": "Discovery of Canadian for-sale or rental listings by city, neighbourhood, map area or MLS number. One page per call (1-200 rows); pass `next_cursor` back as `page`. Use get_listing for the description, detail tables and all photos; use resolve_location to turn a place name into a GeoId and viewport first when you need the bounds."
+      },
+      {
+        "provider": "auction-com",
+        "capability": "real-estate-auctions/suggest_locations",
+        "description": "Resolving a user's place name to the state/city/county/ZIP values search_listings expects, or finding the listing behind a street address."
+      },
+      {
+        "provider": "homes-co-jp",
+        "capability": "housing/get_unit",
+        "description": "After get_building, with a unit_id from its units[] (or the pasted /archive/b-{id}/u-{unit}/ URL), when you need one unit's own rent history, AI rent estimate, features or photos. Use get_building for the whole building; get_rental for a live listing's terms."
+      }
+    ]
+  },
+  "id": "01a263f6-1afe-74a1-b26d-026ce1da0275",
+  "creditsUsed": 2,
+  "feedbackTool": {
+    "name": "firecrawl_search_feedback",
+    "when": "Optional, right after reading these results: say which helped and what you needed that was missing. Firecrawl uses it to improve what later searches return.",
+    "arguments": {
+      "searchId": "01a263f6-1afe-74a1-b26d-026ce1da0275",
+      "rating": "<good | partial | bad>",
+      "valuableResults": "<[{source, position}] of the results that helped>",
+      "missingContent": "<[{topic}] you needed and did not get>"
+    }
+  },
+  "agent_hints": [
+    "All 5 web results are excerpts only (#1 \"https://rieltor.ua/ternopol/houses-sale/%D0%92%D0%B0%D1%80%D1%88%D0%B0%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9+%D0%BC%D1%96%D0%BA%D1%80%D0%BE%D1%80%D0%B0%D0%B9%D0%BE%D0%BD-n17197/\", #2 \"https://lun.ua/sale/ternopil/region-houses-ternopilskyi-district/ru?srsltid=AY6E963IeOblzC08t9me7kXskvc2aPMG7mYNErqzyu99Fm-qEacqW1g0\", #3 \"https://www.spfu.gov.ua/userfiles/pdf/1-8-vidomosti-n60-976-_8350.pdf\" and 2 more). If you need more than an excerpt, use firecrawl_scrape with {\"url\":\"<one of these URLs>\",\"formats\":[\"markdown\"]}. Retrieve only needed pages; do not re-scrape results that already contain the required content."
+  ],
+  "conversationId": "6b1f1d7a-77a2-8b41-b8ac-6c1e8414f0bc"
+}

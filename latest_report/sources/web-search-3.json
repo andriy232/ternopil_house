@@ -1,0 +1,89 @@
+{
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://www.youtube.com/watch?v=RJRAzTe-GNY",
+        "title": "У \"КУТКІВЦЯХ\" ВІДКРИЛИ ОНОВЛЕНИЙ ...",
+        "description": "У Тернополі відкрили оновлений термомодернізований дитячий садок. Знаходиться він на вулиці Петра Батьквського, 46 у мікрорайоні «Кутківці» ...",
+        "position": 1,
+        "source": "web"
+      },
+      {
+        "url": "https://ternopilcity.gov.ua/news/81323.html",
+        "title": "У Тернополі відкрили оновлений термомодернізований дитячий ...",
+        "description": "Окрім дитячого садочку №32, планується термомодернізація ще 19 закладів освіти Тернополя.",
+        "position": 2,
+        "source": "web"
+      },
+      {
+        "url": "https://www.facebook.com/groups/velykihai/posts/4341455615893173/",
+        "title": "Дитячий садок – це країна дитинства, де завжди панує радість, щирий ...",
+        "description": "Дитячий садок – це країна дитинства, де завжди панує радість, щирий сміх та любов. Щиро вітаю з Днем народження дошкільний навчальний заклад « ...",
+        "position": 3,
+        "source": "web"
+      },
+      {
+        "url": "https://te.isuo.org/koatuu/preschools-list/id/6125281701",
+        "title": "ЗДО - Великі Гаї",
+        "description": "Великі Гаї ; 48390, Комунальний дошкільний навчальний заклад \"Ясла-садок \"Країна дитинства\" с.Великі Гаї\" Великогаївської сільської ради Тернопільської області ...",
+        "position": 4,
+        "source": "web"
+      },
+      {
+        "url": "https://pidgorodnyanska-gromada.gov.ua/zaklad-doshkilnoi-osviti-dityachij-sadok-kolobok-sela-velikij-hodachkiv-16-32-05-06-06-2022/",
+        "title": "Заклад дошкільної освіти дитячий садок «Колобок» села Великий ...",
+        "description": "Адреса: 47660, с. Великий Ходачків, вул. Нова, 5. Керівник закладу — Бабій Олександра Ярославівна. Електронна поштова скринька ЗЗСО — dnzkolobok@ukr.net.",
+        "position": 5,
+        "source": "web"
+      },
+      {
+        "url": "https://www.education.ua/kindergartens/s-velyki-hai/",
+        "title": "дитячі садки в с. Великі Гаї",
+        "description": "Знаходьте усі заклади дошкільної освіти в с. Великі Гаї, Великогаївська громада, Тернопільський р-н, Тернопільська обл. Пошук найближчих садків за адресою.",
+        "position": 6,
+        "source": "web"
+      },
+      {
+        "url": "https://velykogaivska-gromada.gov.ua/doshkilni-navchalni-zakladi-11-54-44-20-01-2017/",
+        "title": "Дошкільні навчальні заклади - Великі Гаї",
+        "description": "Індекс: 47722 ; Поштова адреса: Україна, Тернопільська область, Тернопільський район, с.Великі Гаї, вул. Галицька 44-В ; Телефони: 0352490424 ; E-mail: vhai-sadok@ ...",
+        "position": 7,
+        "source": "web"
+      }
+    ],
+    "tools": [
+      {
+        "provider": "childcare-go-kr",
+        "capability": "childcare/nursery_regions",
+        "description": "First step before nursery_search: resolve a province and district name to their ARCODEs."
+      },
+      {
+        "provider": "childcare-go-kr",
+        "capability": "childcare/nursery_search",
+        "description": "To list the nurseries of a district (codes from nursery_regions) and get the stcode for nursery_detail."
+      },
+      {
+        "provider": "childcare-go-kr",
+        "capability": "childcare/nursery_detail",
+        "description": "After nursery_search returned a stcode, to read fees, staffing and per-age capacity for that facility."
+      }
+    ]
+  },
+  "id": "01a263f3-18d3-738d-b261-b6f6acf24c0f",
+  "creditsUsed": 2,
+  "feedbackTool": {
+    "name": "firecrawl_search_feedback",
+    "when": "Optional, right after reading these results: say which helped and what you needed that was missing. Firecrawl uses it to improve what later searches return.",
+    "arguments": {
+      "searchId": "01a263f3-18d3-738d-b261-b6f6acf24c0f",
+      "rating": "<good | partial | bad>",
+      "valuableResults": "<[{source, position}] of the results that helped>",
+      "missingContent": "<[{topic}] you needed and did not get>"
+    }
+  },
+  "agent_hints": [
+    "All 7 web results are excerpts only (#1 \"https://www.youtube.com/watch?v=RJRAzTe-GNY\", #2 \"https://ternopilcity.gov.ua/news/81323.html\", #3 \"https://www.facebook.com/groups/velykihai/posts/4341455615893173/\" and 4 more). If you need more than an excerpt, use firecrawl_scrape with {\"url\":\"<one of these URLs>\",\"formats\":[\"markdown\"]}. Retrieve only needed pages; do not re-scrape results that already contain the required content."
+  ],
+  "conversationId": "6b1f1d7a-77a2-8b41-b8ac-6c1e8414f0bc"
+}

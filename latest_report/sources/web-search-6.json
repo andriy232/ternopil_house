@@ -1,0 +1,85 @@
+{
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://ukrxata.info/estate/74967500",
+        "title": "80000 usd - продам будинок Тернопіль",
+        "description": "# продам будинок\n80'000 USD\n\n![](https://www.google.com/maps/vt?pb=!1m5!1m4!1i15!2i18712!3i11176!4i256!2m3!1e0!2sm!3i803569546!2m3!1e2!2sspotlit!5i1!3m13!2sen-US!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m15!299174093m14!14m13!1m8!1m2!1y0!2y8057592106558186003!2s%2Ffake_latlng_mid!4m2!1x495493400!2x255955800!8b1!2b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=30454)\n\n![](https://www.google.com/maps/vt?pb=!1m5!1m4!1i15!2i18714!3i11176!4i256!2m3!1e0!2sm!3i803569546!2m3!1e2!2sspotlit!5i1!3m13!2sen-US!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m15!299174093m14!14m13!1m8!1m2!1y0!2y8057592106558186003!2s%2Ffake_latlng_mid!4m2!1x495493400!2x255955800!8b1!2b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=73810)\n\n80'000 USD\n\n#### Схожі оголошення:\n[85'000 USD\\\n\\\n\\\n14\\\n\\\n\\\n**продам будинок**\\\n\\\nТернопільська область ,  місто Тернопіль , \\\n\\\n\\\nПродається будинок з ділянкою 6 сот Перші Львівські дачі; Затишний дачний будинок біля міста на перших Львівських дачах — чудова локація з максимально зручним доїздом, оскільки поруч знаходяться зупинка громадського транспорту, дорога та всі необхідні ком](https://ukrxata.info/estate/74646545)",
+        "position": 1,
+        "source": "web"
+      },
+      {
+        "url": "https://ukrxata.info/estate/75003287",
+        "title": "продам будинок Підгороднє - 80000 usd",
+        "description": "Продаж будинку 120 кв.м, ділянка 6 сотих, Підгороднє; Пропонується на продаж сучасний одноповерховий будинок у селі Підгороднє. Загальна площа будинку — 120 ...",
+        "position": 2,
+        "source": "web"
+      },
+      {
+        "url": "https://ukrxata.info/estate/75136898",
+        "title": "Продаж однокімнатної квартири в ЖК Аурум Лаунж -* черга",
+        "description": "Шевченківський; Продаж * квартири в ЖК Auroom Lounge; Продаж однокімнатної квартири в ЖК Аурум Лаунж -* черга -* поверх -**,* кв.м.",
+        "position": 3,
+        "source": "web"
+      },
+      {
+        "url": "https://ukrxata.info/estate/67023871",
+        "title": "80000 грн - будинок Балаклея. Продается частный кирпичный дом ...",
+        "description": "Продается частный кирпичный дом * ком., ванна, гараж,колодец две грубы; Продается частный кирпичный дом * ком., ванна, гараж,колодец две грубы газ срочная продажа!!! Звоните по номеру ************ Ключові слова: продам будинок ...",
+        "position": 4,
+        "source": "web"
+      },
+      {
+        "url": "https://ukrxata.info/estate/65024463",
+        "title": "80000 usd - будинок Бобровиця. Заміський будинок; Заміський ...",
+        "description": "Заміський будинок; Заміський будинок для безцінних моментів Здійсніть мрію про ідеальний заміський будинок. Життя в тиші та спокої у безпосередній близькості до природи. Почніть свою нову історію без міської ...",
+        "position": 5,
+        "source": "web"
+      }
+    ],
+    "tools": [
+      {
+        "provider": "platformazakupowa-pl",
+        "capability": "public-tenders/search_tenders",
+        "description": "Find tenders by keyword or filters; follow `id` into get_tender and, for provider `pz`, `proceeding_id` into get_proceeding."
+      },
+      {
+        "provider": "polypm-com-cn",
+        "capability": "auctions/list_auctions",
+        "description": "Start here to find auction_id values; ended auctions carry total_price, live and upcoming ones carry bidding times and deposit rules."
+      },
+      {
+        "provider": "polypm-com-cn",
+        "capability": "auctions/search",
+        "description": "Find lots (e.g. a spirit, an artist), sessions or auctions by keyword when you have no identifier."
+      },
+      {
+        "provider": "expedia-co-uk",
+        "capability": "hotels/search",
+        "description": "Search Expedia UK hotels for dates and guests in one room. Returns hotel IDs, source URLs, each property's neighbourhood region ID and displayed GBP stay prices. Expedia widens neighbourhood (NEIGHBORHOOD-type) searches with nearby properties; keep only hotels whose neighborhood_id equals region_id for in-area results. Resume with next_offset and the same criteria; results may change between pages."
+      },
+      {
+        "provider": "zillow-com",
+        "capability": "properties/building",
+        "description": "Details and unit availability for one building URL from rental_search (is_building = true). Single homes and units use rental."
+      }
+    ]
+  },
+  "id": "01a263f6-1aeb-7019-a2be-5271c157e9ba",
+  "creditsUsed": 2,
+  "feedbackTool": {
+    "name": "firecrawl_search_feedback",
+    "when": "Optional, right after reading these results: say which helped and what you needed that was missing. Firecrawl uses it to improve what later searches return.",
+    "arguments": {
+      "searchId": "01a263f6-1aeb-7019-a2be-5271c157e9ba",
+      "rating": "<good | partial | bad>",
+      "valuableResults": "<[{source, position}] of the results that helped>",
+      "missingContent": "<[{topic}] you needed and did not get>"
+    }
+  },
+  "agent_hints": [
+    "All 5 web results are excerpts only (#1 \"https://ukrxata.info/estate/74967500\", #2 \"https://ukrxata.info/estate/75003287\", #3 \"https://ukrxata.info/estate/75136898\" and 2 more). If you need more than an excerpt, use firecrawl_scrape with {\"url\":\"<one of these URLs>\",\"formats\":[\"markdown\"]}. Retrieve only needed pages; do not re-scrape results that already contain the required content."
+  ],
+  "conversationId": "6b1f1d7a-77a2-8b41-b8ac-6c1e8414f0bc"
+}

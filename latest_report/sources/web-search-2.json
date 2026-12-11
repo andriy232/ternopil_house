@@ -1,0 +1,114 @@
+{
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://rieltor.ua/ternopol/houses-sale/%D0%9D%D0%BE%D0%B2%D0%B8%D0%B9+%D0%A1%D0%B2%D1%96%D1%82-o1093/",
+        "title": "Купити будинок в Тернополі, Новий Світ - продаж приватних будинків",
+        "description": "home 100 000 $ 1 064 $/м² Тернопіль, Затишна, 49 Тернопіль 94 / 84 / 10 м² 1 поверх 4 сот 3 … 10 хв до Тернополя ✨",
+        "position": 1,
+        "source": "web"
+      },
+      {
+        "url": "https://dom.ria.com/uk/prodazha-domov/ternopol-v-derevne/?page=3",
+        "title": "Продаж будинків в селі біля Тернополя — сторінка 3",
+        "description": "· Перевірено 21 жов. вул. Затишна, 49 Гаї Шевченківські, цена: 100000 $ - фото 1 ... Продається затишний цегляний будинок у передмісті Тернополя. Добротна ...",
+        "position": 2,
+        "source": "web"
+      },
+      {
+        "url": "https://flatfy.ua/uk/%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6-%D0%B1%D1%83%D0%B4%D0%B8%D0%BD%D0%BA%D1%96%D0%B2-%D1%82%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D1%96%D0%BB%D1%8C",
+        "title": "Купити будинок м. Тернопіль, продаж приватних будинків",
+        "description": "Затишна, 49. ЦентрТернопіль. Продаж одноповерхового дуплексу в Гаях ... Давно мрієте про затишний будинок в місті? З нами ваша мрія стане реальністю ...",
+        "position": 3,
+        "source": "web"
+      },
+      {
+        "url": "https://agentiz.ua/en/for-sale-housing-residential-property/id-ua9grv",
+        "title": "2-room apartment 64 m², 16th floor, D. Nechaya St. | Agentiz",
+        "description": "Spacious 2-room apartment in a brick building, 8/10 floors. Modern renovation, individual heating. Fully furnished and equipped with appliances.",
+        "position": 4,
+        "source": "web"
+      },
+      {
+        "url": "https://lun.ua/sale/ternopil/houses?srsltid=AY6E9606WFIYVtAZSu-XmnL6I1-Ag4yapC3FpvWbG3svDtZRlWsH89QU",
+        "title": "Купити будинок Тернопіль. Продаж приватних будинків",
+        "description": "Зручний вибір нерухомості на ЛУН: всі оголошення про продаж приватних будинків Тернопіль з фото, ціною, площею земельної ділянки.",
+        "position": 5,
+        "source": "web"
+      },
+      {
+        "url": "https://www.tiket.com/en-id/hotel/ukraine/234866567261483258504864665664483249865979326348645867323853616664326086656648-705001715149397091",
+        "title": "Затишна квартира біля парку Центр міста, Ternopil's'ka - Cheap Booking ...",
+        "description": "All rooms are fully booked. has a kitchen and a living room. located at 5 вулиця Коцюбинського",
+        "position": 6,
+        "source": "web"
+      },
+      {
+        "url": "https://www.facebook.com/groups/388445422352015/posts/1836279984235211/",
+        "title": "ПРОДАЖ БУДИНКІВ В м. ТЕРНОПОЛІ",
+        "description": "Територія доглянута, повністю огороджена, встановлені автоматичні ворота. Є септик та свердловина. ✨ Чудове поєднання заміського затишку, ...",
+        "position": 7,
+        "source": "web"
+      }
+    ],
+    "tools": [
+      {
+        "provider": "zillow-com",
+        "capability": "properties/rental_search",
+        "description": "Discovery of rentals by area and filters; pass next_cursor back as cursor for later pages. Use rental for one listing and building for one apartment community."
+      },
+      {
+        "provider": "zillow-com",
+        "capability": "properties/building",
+        "description": "Details and unit availability for one building URL from rental_search (is_building = true). Single homes and units use rental."
+      },
+      {
+        "provider": "zillow-com",
+        "capability": "properties/map",
+        "description": "Property/building clusters in a small map viewport (at most 0.1 degrees per axis). Each card carries only what Zillow's safelisted map document returns: zpid, url, status, price, currency, tax_assessed_value, coordinates, provider_listing_id and community/subdivision. Call property with the zpid for beds, baths, areas, home type, photos and the street address."
+      },
+      {
+        "provider": "zillow-com",
+        "capability": "properties/rental",
+        "description": "Details for one rental identified by zpid or /homedetails/ URL from rental_search (is_building = false). For apartment communities use building."
+      },
+      {
+        "provider": "zillow-com",
+        "capability": "properties/price_history",
+        "description": "Public listing and sale price events, timestamps and changes."
+      },
+      {
+        "provider": "realtor-ca",
+        "capability": "property-listings/resolve_location",
+        "description": "Before search_listings when you need the GeoId or the viewport of a city, neighbourhood or region, or to disambiguate a place name."
+      },
+      {
+        "provider": "zillow-com",
+        "capability": "properties/search",
+        "description": "Find for-sale listings in a region or a map box. Chain from locations: pass its region_id (or region_ids[0]) as region_id and its region_types[0] / region_subtype as region_type; bounds are then optional and the response's pages[].region.bounds carries the region's box for map or a narrower search. Alternatively supply bounds as {west, east, south, north} in longitude/latitude degrees. Rental listings are not supported by this search."
+      },
+      {
+        "provider": "zillow-com",
+        "capability": "properties/comparables",
+        "description": "Zillow home valuation comparables, distinct from nearby homes."
+      }
+    ]
+  },
+  "id": "01a263f3-18f8-75ca-92f2-ba343c6d055d",
+  "creditsUsed": 2,
+  "feedbackTool": {
+    "name": "firecrawl_search_feedback",
+    "when": "Optional, right after reading these results: say which helped and what you needed that was missing. Firecrawl uses it to improve what later searches return.",
+    "arguments": {
+      "searchId": "01a263f3-18f8-75ca-92f2-ba343c6d055d",
+      "rating": "<good | partial | bad>",
+      "valuableResults": "<[{source, position}] of the results that helped>",
+      "missingContent": "<[{topic}] you needed and did not get>"
+    }
+  },
+  "agent_hints": [
+    "All 7 web results are excerpts only (#1 \"https://rieltor.ua/ternopol/houses-sale/%D0%9D%D0%BE%D0%B2%D0%B8%D0%B9+%D0%A1%D0%B2%D1%96%D1%82-o1093/\", #2 \"https://dom.ria.com/uk/prodazha-domov/ternopol-v-derevne/?page=3\", #3 \"https://flatfy.ua/uk/%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6-%D0%B1%D1%83%D0%B4%D0%B8%D0%BD%D0%BA%D1%96%D0%B2-%D1%82%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D1%96%D0%BB%D1%8C\" and 4 more). If you need more than an excerpt, use firecrawl_scrape with {\"url\":\"<one of these URLs>\",\"formats\":[\"markdown\"]}. Retrieve only needed pages; do not re-scrape results that already contain the required content."
+  ],
+  "conversationId": "6b1f1d7a-77a2-8b41-b8ac-6c1e8414f0bc"
+}

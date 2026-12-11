@@ -1,0 +1,149 @@
+[
+  {
+    "id": "stefanyka",
+    "coords": [
+      49.54890953,
+      25.61639257
+    ],
+    "checkedAt": "2026-12-11T09:19:59.191921+02:00",
+    "image": "sources/satellite-stefanyka.jpg",
+    "imageryDate": null,
+    "tiles": [
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89412/149724",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89412/149725",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89412/149726",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149724",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149725",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149726",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89414/149724",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89414/149725",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89414/149726",
+        "status": 200
+      }
+    ],
+    "success": true
+  },
+  {
+    "id": "corner",
+    "coords": [
+      49.508705,
+      25.6100247
+    ],
+    "checkedAt": "2026-12-11T09:19:59.582761+02:00",
+    "image": "sources/satellite-corner.jpg",
+    "imageryDate": null,
+    "tiles": [
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89457/149719",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89457/149720",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89457/149721",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89458/149719",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89458/149720",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89458/149721",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89459/149719",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89459/149720",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89459/149721",
+        "status": 200
+      }
+    ],
+    "success": true
+  },
+  {
+    "id": "vhai-lesi-34082264",
+    "coords": [
+      49.51928661888711,
+      25.642342685986925
+    ],
+    "checkedAt": "2026-12-11T09:19:59.993907+02:00",
+    "image": "sources/satellite-vhai-lesi-34082264.jpg",
+    "imageryDate": null,
+    "tiles": [
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89445/149743",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89445/149744",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89445/149745",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149743",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149744",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149745",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89447/149743",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89447/149744",
+        "status": 200
+      },
+      {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89447/149745",
+        "status": 200
+      }
+    ],
+    "success": true
+  }
+]

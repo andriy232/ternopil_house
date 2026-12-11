@@ -1,0 +1,49 @@
+{
+  "success": true,
+  "data": {
+    "web": [],
+    "tools": [
+      {
+        "provider": "zillow-com",
+        "capability": "properties/rental_search",
+        "description": "Discovery of rentals by area and filters; pass next_cursor back as cursor for later pages. Use rental for one listing and building for one apartment community."
+      },
+      {
+        "provider": "zillow-com",
+        "capability": "properties/building",
+        "description": "Details and unit availability for one building URL from rental_search (is_building = true). Single homes and units use rental."
+      },
+      {
+        "provider": "homes-co-jp",
+        "capability": "housing/get_rental",
+        "description": "With a room_hash from get_building's listed_rooms or a pasted https://www.homes.co.jp/chintai/room/{hash}/ URL. A listing that has been taken down is not_found."
+      },
+      {
+        "provider": "streeteasy-com",
+        "capability": "properties/building",
+        "description": "Who manages a NYC building, its leasing office, and which rental units are available there now. Pass a streeteasy.com/building/<slug> URL (a unit URL also works), a slug or a numeric building id."
+      },
+      {
+        "provider": "realtor-ca",
+        "capability": "property-listings/search_listings",
+        "description": "Discovery of Canadian for-sale or rental listings by city, neighbourhood, map area or MLS number. One page per call (1-200 rows); pass `next_cursor` back as `page`. Use get_listing for the description, detail tables and all photos; use resolve_location to turn a place name into a GeoId and viewport first when you need the bounds."
+      }
+    ]
+  },
+  "id": "01a263f6-1bb3-74e5-a3df-90a02ba3b977",
+  "creditsUsed": 0,
+  "feedbackTool": {
+    "name": "firecrawl_search_feedback",
+    "when": "Optional, right after reading these results: say which helped and what you needed that was missing. Firecrawl uses it to improve what later searches return.",
+    "arguments": {
+      "searchId": "01a263f6-1bb3-74e5-a3df-90a02ba3b977",
+      "rating": "<good | partial | bad>",
+      "valuableResults": "<[{source, position}] of the results that helped>",
+      "missingContent": "<[{topic}] you needed and did not get>"
+    }
+  },
+  "agent_hints": [
+    "No web results were returned. If the task is still unresolved, use firecrawl_search again with {\"query\":\"<broader or alternative query>\",\"sources\":[\"web\"]}."
+  ],
+  "conversationId": "6b1f1d7a-77a2-8b41-b8ac-6c1e8414f0bc"
+}
