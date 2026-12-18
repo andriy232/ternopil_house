@@ -8,10 +8,12 @@ rank={'Центр':0,'Східний':1,'Новий світ':2,'БАМ':3,'Ка
 for r in rows:
  r['rank']=next((v for k,v in list(rank.items())[:6] if r['district'].startswith(k)),6 if any(k in r['district'] for k in ['Кутківці','Пронятин','Великі Гаї','Підгороднє','Передмістя']) else 7)
  r['centerKm']=r.get('centerKm') if r.get('coords') else None
-def fmt(v):return '—' if v is None else format(v,',').replace(',',' ') if isinstance(v,(int,float)) else str(v)
+def fmt(v):
+ if isinstance(v,float) and v.is_integer():v=int(v)
+ return '—' if v is None else format(v,',').replace(',',' ').replace('.',',') if isinstance(v,(int,float)) else str(v)
 def state_link(url,label,verified,removed=False,unverified_note='не перевірено'):
  text=E(label)
- if removed:return '<span class="muted">'+text+' — сторінку видалено</span>'
+ if removed:return '<span class="muted">'+text+' — сторінку знято або вона недоступна</span>'
  if not verified:return '<span class="muted">'+text+' — '+E(unverified_note)+'</span>'
  link='<a target="_blank" rel="noopener" href="'+E(url)+'">'+text+'</a>'
  return link if verified else '<span class="muted">'+link+' — '+E(unverified_note)+'</span>'
@@ -20,7 +22,7 @@ def links(r):
  for s in r.get('sources',[]):
   if not s.get('url'):continue
   label=s.get('label','Оголошення')
-  ident=re.search(r'(?:view/|estate/)(\d+)|-(ID[^./]+)\.html|-(\d+)\.html|ann-([\d-]+)\.html',s['url'])
+  ident=re.search(r'(?:view/|estate/|realty/|realty\.aspx\?id=)(\d+)|-(ID[^./]+)\.html|-(\d+)\.html|ann-([\d-]+)\.html',s['url'])
   code=next((x for x in ident.groups() if x),'') if ident else ''
   out.append(state_link(s['url'],(label+' '+code).strip(),s.get('verified'),s.get('removed')))
  return ' · '.join(out)
@@ -51,7 +53,7 @@ def rowhtml(r):
  details='<div class="facts">'+''.join('<div><b>'+E(k)+'</b><p>'+E(v)+'</p></div>' for k,v in d)+'</div>'
  details+='<p>'+measurement(r,'rail','Колія')+'<br>'+measurement(r,'cemetery','Цвинтар')+'</p>'
  details+='<p><b>Зупинка та садочок.</b> '+E(r.get('infrastructure',''))+'</p>'
- if not r.get('infrastructure'):details+='<p>'+measurement(r,'stop','Найближча знайдена зупинка')+'<br>'+measurement(r,'kindergarten','Найближчий знайдений садочок')+'. Відстані по прямій; повнота POI та реальний пішохідний маршрут не гарантовані.</p>'
+ if not r.get('infrastructure') or any(k in r.get('measurements',{}) for k in ('stop','kindergarten')):details+='<p>'+measurement(r,'stop','Найближча знайдена зупинка')+'<br>'+measurement(r,'kindergarten','Найближчий знайдений садочок')+'. Відстані по прямій. Маршрут пішки від воріт потребує окремої перевірки.</p>'
  if r.get('route'):details+='<p><a target="_blank" rel="noopener" href="'+E(r['route'])+'">Google Maps: маршрут до садочка (потребує перевірки)</a></p>'
  if r.get('duplicates'):details+='<p><b>Зіставлення дублікатів.</b> '+E(r['duplicates'])+'</p>'
  if r.get('cadastreLinks'):details+='<p><b>Кадастрові сторінки.</b> '+cadastrelinks(r)+'<br><span class="small">'+E(r.get('cadastreNote','Сторінка довідкова. Перед угодою потрібні актуальні офіційні витяги та перевірка всіх ділянок, що входять у продаж.'))+'</span></p>'
@@ -113,7 +115,7 @@ css=r'''
 pages=[('index.html','Актуальні сторінки'),('map.html','Карта будинків і ділянок Тернополя та передмістя'),('excluded.html','Що відсіяно або не включено'),('removed.html','Видалені оголошення'),('cadastre.html','Кадастрові сторінки'),('sources.html','Проаналізовані сайти')]
 def header(current):
  nav='<nav class="tabs" aria-label="Сторінки звіту">'+''.join('<a href="'+name+'"'+(' aria-current="page"' if name==current else '')+'>'+E(title)+'</a>' for name,title in pages)+'</nav>'
- return '<header><h1>Власний двір ближче до центру</h1><details class="headerdetails"><summary>Критерії</summary><p>До $110 000 · від 3 соток · окремий будинок · пріоритет від 80 м² · відступ стіни від тротуару 1–2 м. Колія та цвинтар — від 100 м; заміські варіанти — зі зупинкою і садочком до 500 м.</p></details><p class="small" style="color:#bbd2d6">Перевірено '+E(stamp)+' · Київ</p>'+nav+'</header>'
+ return '<header><h1>Власний двір ближче до центру</h1><details class="headerdetails"><summary>Критерії</summary><p>Окремий будинок до $110 000 · від 3 соток · пріоритет від 80 м² · відступ стіни від тротуару хоча б 1–2 м. Земля для житлової забудови з комунікаціями до $50 000 · від 6 соток. До колії та межі цвинтаря щонайменше 100 м. У Кутківцях, Пронятині, Великих Гаях і Підгородньому від воріт до зупинки й садочка має бути до 500 м пішки до кожного.</p></details><p class="small" style="color:#bbd2d6">Перевірено '+E(stamp)+' · Київ</p>'+nav+'</header>'
 leafcss=(root/'assets/leaflet.css').read_text(encoding='utf8');leafjs=(root/'assets/leaflet.js').read_text(encoding='utf8')
 maplibrecss=(root/'assets/maplibre-gl.css').read_text(encoding='utf8');maplibrejs=(root/'assets/maplibre-gl.js').read_text(encoding='utf8');maplibreleaflet=(root/'assets/leaflet-maplibre-gl.js').read_text(encoding='utf8')
 css+='\n.tabs{display:flex;gap:7px;flex-wrap:wrap;margin-top:18px}.tabs a{color:#e4f0ef;border:1px solid #71939a;border-radius:6px;padding:7px 11px;font-size:13px}.tabs a[aria-current="page"]{background:#fff;color:#183842;border-color:#fff;font-weight:700}.tabs a:hover{background:#315763;text-decoration:none}header .tabs a[aria-current="page"]:hover{background:#fff}.page-intro{max-width:1000px}.empty{padding:24px;background:#fff;border:1px solid #d9dfdb;border-radius:8px}html:target{scroll-margin-top:20px}.stats{grid-template-columns:repeat(4,1fr)}@media(max-width:600px){.stats{grid-template-columns:repeat(2,1fr)}}'
@@ -152,7 +154,8 @@ for(const r of rows){
  if(!r.coords)continue;
  const group=colocated[r.coords.join(',')],offset=(group.indexOf(r.id)-(group.length-1)/2)*32;
  const icon=L.divIcon({className:'pin '+(r.section==='active'?'':'reject ')+(!r.numberKnown?'approx':''),html:String(r.number),iconSize:[30,30],iconAnchor:[15-offset,15]});
-  const p='<div class="popup"><img src="'+esc(r.thumbnail)+'"><p><b>'+esc(r.address)+'</b><br>'+esc(r.district)+' · $'+Number(r.price).toLocaleString('uk-UA')+'</p><p>'+esc(r.mapPrecision)+'</p><p>'+esc(r.reason)+'</p><a href="'+({active:'index.html',excluded:'excluded.html',removed:'removed.html'}[r.section])+'#row-'+encodeURIComponent(r.id)+'">До таблиці</a> · <a href="'+esc(r.map)+'" target="_blank">Google Maps</a></div>';
+ const price=r.priceLabel||(r.priceCurrency==='EUR'?'€':'$')+Number(r.price).toLocaleString('uk-UA');
+ const p='<div class="popup">'+(r.thumbnail?'<img src="'+esc(r.thumbnail)+'">':'')+'<p><b>'+esc(r.address)+'</b><br>'+esc(r.district)+' · '+esc(price)+'</p><p>'+esc(r.mapPrecision)+'</p><p>'+esc(r.reason)+'</p><a href="'+({active:'index.html',excluded:'excluded.html',removed:'removed.html'}[r.section])+'#row-'+encodeURIComponent(r.id)+'">До таблиці</a> · <a href="'+esc(r.map)+'" target="_blank">Google Maps</a></div>';
  markers[r.id]=L.marker(r.coords,{icon,title:r.number+'. '+r.address}).bindPopup(p).addTo(houses);
 }
 L.control.layers({}, {'Будинки й ділянки':houses,'Колії':rail,'Цвинтарі':cem,'Садочки':kindergartens,'Зупинки':stops},{collapsed:true}).addTo(map);
@@ -179,12 +182,17 @@ def page(name,title,content,scripts=''):
  (O/name).write_text(document,encoding='utf8')
  return document
 def listing_page(name,title,items,note,extra=''):
- content='<section><h2>'+E(title)+'</h2><p class="sectionnote">'+E(note)+'</p>'+(toolbar+noscript+table(items) if items else '<p class="empty">Наразі немає оголошень у цьому розділі.</p>')+'</section>'+extra
+ priority=''
+ if name=='index.html':
+  for r in excluded:
+   if r.get('userPriority') and r.get('priorityNote'):
+    priority+='<div class="notice"><b>Пріоритет користувача · <a href="excluded.html#row-'+E(r['id'])+'">'+E(r['address'])+'</a></b> · '+E(r['priorityNote'])+'</div>'
+ content='<section><h2>'+E(title)+'</h2><p class="sectionnote">'+E(note)+'</p>'+priority+(toolbar+noscript+table(items) if items else '<p class="empty">Наразі немає оголошень у цьому розділі.</p>')+'</section>'+extra
  return page(name,title,content,'<script>'+tablejs+'</script>' if items else '')
 main_extra='<section id="method"><h2>Як читати відстані та висновки</h2><div class="card"><p>'+E(D.get('methodologySummary','Методологія та дати перевірки наведені в картках.'))+'</p><p>Центр — Театральний майдан (49.5537, 25.5948). Відстані по прямій від адресної точки або позначеного приблизного маркера; це не час і не маршрут ходьби.</p><p>'+E(D.get('photoReviewNote',''))+'</p></div></section>'
 main_extra+='<section id="summary-end"><h2>Підсумок перевірки</h2>'+summary_block+'<p><a href="changes.md">Зміни проти попереднього звіту</a> · <a href="report.md">Текстовий звіт</a> · <a href="listings.json">Дані JSON</a> · <a href="houses.geojson">Мітки GeoJSON</a></p></section>'
 main_extra+='<section id="automation"><h2>Щоденний пошук Windows</h2><div class="card"><p><b>TernopilHouseSearchDaily · щодня о 09:00 за Києвом.</b> Після успішної перевірки сценарій оновлює latest_report, створює Git-коміт за наявності змін і публікує його через GitHub Pages.</p><p>Потрібні ввімкнений комп’ютер, вхід у Windows, інтернет та чинна авторизація Codex. У разі помилки попередній звіт зберігається. Поштове сповіщення створюється лише для рядка з qualified_all_criteria=true.</p></div></section>'
-index=listing_page('index.html','Актуальні сторінки',active,'Актуальний добір містить прочитані сторінки й особистий пріоритет користувача. Дата та обмеження доступу вказані окремо; невідомі заїзд або номер не приховують варіант.',main_extra)
+index=listing_page('index.html','Актуальні сторінки',active,'Тут зібрано доступні пропозиції в межах бюджету. Невідомі заїзд, номер будинку й інші непідтверджені умови зазначено в картках.',main_extra)
 (O/'report.html').write_text(index,encoding='utf8')
 listing_page('excluded.html','Що відсіяно або не включено',excluded,'Тут зібрані явні порушення та варіанти з непідтвердженими обов’язковими умовами. Непідтверджене не прирівнюється до доведеного недоліку.')
 listing_page('removed.html','Видалені оголошення',removed,'Зняті сторінки та оголошення, про недоступність яких повідомлено. Недоступність сторінки не доводить продаж будинку чи ділянки; інші доступні джерела показано в картці.')
@@ -193,15 +201,15 @@ page('map.html','Карта будинків і ділянок Тернопол�
 page('cadastre.html','Кадастрові сторінки','<section><h2>Кадастрові сторінки</h2><p class="sectionnote">Наведено лише номери, які прямо вказані в оголошенні або прив’язані до точної адреси. Сторонні кадастрові сторінки довідкові; перед завдатком потрібні актуальні офіційні витяги щодо кожної ділянки у складі продажу.</p>'+cadastrehtml+'</section>')
 page('sources.html','Проаналізовані сайти','<section><h2>Проаналізовані сайти</h2><p class="sectionnote">Для прочитаних сторінок вхід не потрібний. 403 / 429 / таймаут означають технічне обмеження, а не продаж. Контактні форми, реєстрація і листування не використовувалися.</p>'+sourcehtml+'</section>')
 (O/'listings.json').write_text(json.dumps(D,ensure_ascii=False,indent=2),encoding='utf8')
-geo={'type':'FeatureCollection','features':[{'type':'Feature','geometry':{'type':'Point','coordinates':r['coords'][::-1]},'properties':{k:r.get(k) for k in ['number','id','kind','address','district','price','section','mapPrecision','reason','map']}} for r in rows if r.get('coords')]}
+geo={'type':'FeatureCollection','features':[{'type':'Feature','geometry':{'type':'Point','coordinates':r['coords'][::-1]},'properties':{k:r.get(k) for k in ['number','id','kind','address','district','price','priceCurrency','priceLabel','area','land','section','qualified_all_criteria','mapPrecision','reason','map']}} for r in rows if r.get('coords')]}
 (O/'houses.geojson').write_text(json.dumps(geo,ensure_ascii=False,indent=2),encoding='utf8')
 md=['# Будинки й ділянки Тернополя — '+stamp,'',D.get('summary',''),'','## Зміни й обмеження','',D.get('decisionSummary',''),'',D.get('landSummary',''),'']
 md+=['- '+x for x in D.get('coverageLimitations',[])]+['']
 for title,items in [('Актуальні сторінки',active),('Що відсіяно або не включено',excluded),('Видалені оголошення',removed)]:
- md+=['## '+title,'','| № / Об’єкт | Ціна | м² / сотки | Висновок і setback |','|---|---:|---|---|']
+ md+=['## '+title,'','| № / Об’єкт | Ціна | м² / сотки | Висновок і відступ від тротуару |','|---|---:|---|---|']
  for r in items:
   source=next((s for s in r['sources'] if not s.get('removed') and s.get('verified') and s.get('sourceType')=='detail' and s.get('url')),None)
-  title='['+r['address']+']('+source['url']+')' if source else r['address']+(' (сторінка видалена)' if r['section']=='removed' else ' (деталь не підтверджена)')
+  title='['+r['address']+']('+source['url']+')' if source else r['address']+(' (сторінку знято або вона недоступна)' if r['section']=='removed' else ' (оголошення не підтверджено)')
   md+=['| '+str(r['number'])+'. '+title+' | '+str(r.get('priceLabel') or '$'+fmt(r['price']))+' | '+fmt(r['area'])+' / '+fmt(r['land'])+' | '+r['reason']+' Відступ: '+r.get('setback','Не встановлено.')+' |']
  md+=['']
 md+=['[Актуальні сторінки](index.html) · [Карта](map.html) · [Відсіяно](excluded.html) · [Видалені оголошення](removed.html) · [Кадастр](cadastre.html) · [Джерела та дати](sources.html) · [Зміни](changes.md)']

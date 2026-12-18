@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-18",
+ "scope": [
+  "УкрХата, агенції, міські будинки",
+  "SvitBudov, житлова земля",
+  "Тернопільська міська рада, садочки",
+  "МЛС",
+  "Лідер",
+  "RITM, BestRealty"
+ ],
+ "method": "Вебпошук. URL видачі слугують лише для навігації, статус оцінено окремо за прямим змістом.",
+ "urls": {
+  "w1": [
+   "https://ukrxata.info/estate/73511392",
+   "https://ukrxata.info/estate/70767337",
+   "https://rieltor.ua/ternopol/houses-sale/%D0%94%D1%80%D1%83%D0%B6%D0%B1%D0%B0-o1096/",
+   "https://svitbudov.com/prodazh-kvartyry/ternopil/?page=59",
+   "https://flagma.ua/2098653/products/prodazha-domov/page-7/",
+   "https://dom.ria.com/uk/prodazha-domov/ternopol-rayon-druzhba/",
+   "https://ua.m2bomber.com/house-sell/ternopil-20-3058686?obj-not-found=573844974",
+   "https://dom.ria.com/uk/prodazha-domov/ternopol-chast-doma-rayon-novyi-svet/",
+   "https://lun.ua/sale/ternopil/houses-novyi-svit",
+   "https://dom.ria.com/uk/prodazha-domov/ternopol-s-udobstvami/?page=3",
+   "https://dom.ria.com/uk/prodazha-domov/ternopol-rayon-novyi-svet/",
+   "https://ua.m2bomber.com/house-sell/ternopil-20-3058686?page=11",
+   "https://www.youtube.com/watch?v=5J1j_kF1A08"
+  ],
+  "w2": [
+   "https://svitbudov.com/prodazh-zemelni-dilianky/pidhorodne-ternopilska-obl/",
+   "https://svitbudov.com/prodazh-zemelni-dilianky/ternopilska-obl/?page=19",
+   "https://svitbudov.com/prodazh-zemelni-dilianky/pidhorodnie-ternopilska-obl/",
+   "https://dom.ria.com/uk/prodazha-uchastkov/region-ternopolskyi/?page=20",
+   "https://dom.ria.com/uk/prodazha-uchastkov/ternopol-rayon-kutkovtsy/",
+   "https://svitbudov.com/nerukhomist/ternopilska-obl/?page=191",
+   "https://dom.ria.com/uk/realty-prodaja-uchastok-pod-jiluyu-zastroyku-ternopol-pronyatin-proektnaya-ulitsa-33867329.html",
+   "https://dom.ria.com/uk/prodazha-uchastkov/obl-ternopolskaya/?page=17",
+   "https://dom.ria.com/uk/prodazha-uchastkov/obl-ternopolskaya-pod-zastroyku/?page=7",
+   "https://ukrxata.info/search/estates/ternopilska-oblast-ternopil/prodam/zemlya/uah?days=90&sort.direction=TO_HIGH&sort.field=SCORE",
+   "https://dom.ria.com/uk/prodazha-uchastkov/obl-ternopolskaya/?page=42"
+  ],
+  "w3": [
+   "https://invest.ternopilcity.gov.ua/news/81323.html",
+   "https://test.ternopilcity.gov.ua/news/60713.html",
+   "https://ternopilcity.gov.ua/app7/8-p18-12-2-03_10_22.pdf#page=2",
+   "https://ternopilcity.gov.ua/app11/10-dodatok-pohilyak-26-08-25.pdf#page=1",
+   "https://ternopilcity.gov.ua/gromadyanam/osvita-mista/55395.html",
+   "https://ternopilcity.gov.ua/en/gromadyanam/osvita-mista/55395.html",
+   "https://ternopilcity.gov.ua/en/sesiya/rishennya-sesii/62538.html",
+   "https://ternopilcity.gov.ua/app10/ternopil-2022-vzgp.pdf#page=114",
+   "https://ternopilcity.gov.ua/news/58833.html"
+  ],
+  "w4": [
+   "https://mls.te.ua/",
+   "https://mls.te.ua/listing.aspx?aptype=1",
+   "https://mls.te.ua/listing.aspx?aptype=400%2C411%2C404%2C403%2C401%2C427%2C407%2C433%2C4000",
+   "https://mls.te.ua/listing.aspx?aptype=5",
+   "https://mls.te.ua/o.aspx?id=808457",
+   "https://mls.te.ua/user.aspx?id=3544",
+   "https://mls.te.ua/user.aspx?id=2256",
+   "https://mls.te.ua/user.aspx?id=2132",
+   "https://mls.te.ua/about.aspx",
+   "https://mls.te.ua/o.aspx?id=218677"
+  ],
+  "w5": [],
+  "w6": [
+   "https://www.home.ritm.group/prodayetsya-polovina-budinka-65-m2-po-v-rajoni-druzhba-po-vul-zagrebelna-z-5-sotimi-zemelnoyi-dilyanki",
+   "https://bestrealty.com.ua/en/realty-budynok-prodazh-ternopil-46940.html",
+   "https://bestrealty.com.ua/en/realty-budynok-prodazh-ternopil-polyova-street-47331.html",
+   "https://bestrealty.com.ua/realty-budynok-prodazh-ternopil-mykulynetska-street-45415.html",
+   "https://home.ritm.group/3-k-kvartira-po-vulici-sheptickogo-101a",
+   "https://www.home.ritm.group/prodayetsya-2-poverhovij-budinok-v-rajoni-kanada-po-vul-lemkivska-z-dilyankoyu-v-46-sotih",
+   "https://home.ritm.group/kotedzh-121-m2-ta-vlasne-podvirya-v-r-ni-druzhba-za-vul-verbickogo",
+   "https://bestrealty.com.ua/realty-budynok-prodazh-ternopil-haiova-street-44757.html",
+   "https://home.ritm.group/3-k-kvartira-z-remontom-za-vulchajkovskogo-46",
+   "https://www.home.ritm.group/2-poverhovij-budinok-po-vul-malishka-9",
+   "https://bestrealty.com.ua/agency/5/show",
+   "https://bestrealty.com.ua/ru/realty-budynok-prodazh-ternopil-brodivska-street-44217.html"
+  ]
+ }
+}
