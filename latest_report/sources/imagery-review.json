@@ -5,7 +5,7 @@
    49.54890953,
    25.61639257
   ],
-  "checkedAt": "2026-12-18T09:12:58.524072+02:00",
+  "checkedAt": "2026-12-25T09:12:50.771768+02:00",
   "image": "sources/satellite-stefanyka.jpg",
   "imageryDate": null,
   "tiles": [
@@ -54,7 +54,7 @@
    49.508705,
    25.6100247
   ],
-  "checkedAt": "2026-12-18T09:12:58.968984+02:00",
+  "checkedAt": "2026-12-25T09:12:51.136185+02:00",
   "image": "sources/satellite-corner.jpg",
   "imageryDate": null,
   "tiles": [
@@ -100,648 +100,11 @@
  {
   "id": "vhai-lesi-34082264",
   "coords": [
-   49.51928661888711,
-   25.642342685986925
-  ],
-  "checkedAt": "2026-12-18T09:12:59.358823+02:00",
-  "image": "sources/satellite-vhai-lesi-34082264.jpg",
-  "imageryDate": null,
-  "tiles": [
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89445/149743",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89445/149744",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89445/149745",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149743",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149744",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149745",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89447/149743",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89447/149744",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89447/149745",
-    "status": 200
-   }
-  ],
-  "success": true
- },
- {
-  "id": "marker-60",
-  "coords": [
-   49.5413254,
-   25.51949191
-  ],
-  "checkedAt": "2026-12-18T09:17:46.010696+02:00",
-  "image": "sources/satellite-marker-60.jpg",
-  "imageryDate": null,
-  "tiles": [
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89420/149653",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89420/149654",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89420/149655",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89421/149653",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89421/149654",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89421/149655",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89422/149653",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89422/149654",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89422/149655",
-    "status": 200
-   }
-  ],
-  "success": true
- },
- {
-  "id": "marker-699",
-  "coords": [
-   49.521349713691244,
-   25.66934884160996
-  ],
-  "checkedAt": "2026-12-18T09:17:46.389277+02:00",
-  "image": "sources/satellite-marker-699.jpg",
-  "imageryDate": null,
-  "tiles": [
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89443/149762",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89443/149763",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89443/149764",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89444/149762",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89444/149763",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89444/149764",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89445/149762",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89445/149763",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89445/149764",
-    "status": 200
-   }
-  ],
-  "success": true
- },
- {
-  "id": "marker-709",
-  "coords": [
-   49.511623,
-   25.666893
-  ],
-  "checkedAt": "2026-12-18T09:17:46.831208+02:00",
-  "image": "sources/satellite-marker-709.jpg",
-  "imageryDate": null,
-  "tiles": [
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89454/149761",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89454/149762",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89454/149763",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89455/149761",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89455/149762",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89455/149763",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89456/149761",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89456/149762",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89456/149763",
-    "status": 200
-   }
-  ],
-  "success": true
- },
- {
-  "id": "marker-711",
-  "coords": [
-   49.52362657,
-   25.67025822
-  ],
-  "checkedAt": "2026-12-18T09:17:47.151877+02:00",
-  "image": "sources/satellite-marker-711.jpg",
-  "imageryDate": null,
-  "tiles": [
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89440/149763",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89440/149764",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89440/149765",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89441/149763",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89441/149764",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89441/149765",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89442/149763",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89442/149764",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89442/149765",
-    "status": 200
-   }
-  ],
-  "success": true
- },
- {
-  "id": "marker-717",
-  "coords": [
-   49.55396583,
-   25.52090023
-  ],
-  "checkedAt": "2026-12-18T09:17:47.572671+02:00",
-  "image": "sources/satellite-marker-717.jpg",
-  "imageryDate": null,
-  "tiles": [
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89406/149654",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89406/149655",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89406/149656",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89407/149654",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89407/149655",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89407/149656",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89408/149654",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89408/149655",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89408/149656",
-    "status": 200
-   }
-  ],
-  "success": true
- },
- {
-  "id": "marker-720",
-  "coords": [
-   49.54172314056859,
-   25.519555345487163
-  ],
-  "checkedAt": "2026-12-18T09:17:47.822775+02:00",
-  "image": "sources/satellite-marker-720.jpg",
-  "imageryDate": null,
-  "tiles": [
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89420/149653",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89420/149654",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89420/149655",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89421/149653",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89421/149654",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89421/149655",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89422/149653",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89422/149654",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89422/149655",
-    "status": 200
-   }
-  ],
-  "success": true
- },
- {
-  "id": "marker-767",
-  "coords": [
-   49.59178631,
-   25.54640828
-  ],
-  "checkedAt": "2026-12-18T09:17:48.233287+02:00",
-  "image": "sources/satellite-marker-767.jpg",
-  "imageryDate": null,
-  "tiles": [
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89364/149673",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89364/149674",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89364/149675",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89365/149673",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89365/149674",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89365/149675",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89366/149673",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89366/149674",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89366/149675",
-    "status": 200
-   }
-  ],
-  "success": true
- },
- {
-  "id": "marker-783",
-  "coords": [
-   49.55121541,
-   25.60437524
-  ],
-  "checkedAt": "2026-12-18T09:17:48.576801+02:00",
-  "image": "sources/satellite-marker-783.jpg",
-  "imageryDate": null,
-  "tiles": [
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89409/149715",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89409/149716",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89409/149717",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89410/149715",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89410/149716",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89410/149717",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89411/149715",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89411/149716",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89411/149717",
-    "status": 200
-   }
-  ],
-  "success": true
- },
- {
-  "id": "marker-719",
-  "coords": [
-   49.53869216,
-   25.51988518
-  ],
-  "checkedAt": "2026-12-18T09:17:48.888952+02:00",
-  "image": "sources/satellite-marker-719.jpg",
-  "imageryDate": null,
-  "tiles": [
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89423/149654",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89423/149655",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89423/149656",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89424/149654",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89424/149655",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89424/149656",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89425/149654",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89425/149655",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89425/149656",
-    "status": 200
-   }
-  ],
-  "success": true
- },
- {
-  "id": "parcel0311",
-  "coords": [
-   49.589708,
-   25.544322
-  ],
-  "checkedAt": "2026-12-18T09:28:55.001089+02:00",
-  "image": "sources/satellite-parcel0311.jpg",
-  "imageryDate": null,
-  "tiles": [
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89366/149671",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89366/149672",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89366/149673",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89367/149671",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89367/149672",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89367/149673",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89368/149671",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89368/149672",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89368/149673",
-    "status": 200
-   }
-  ],
-  "success": true
- },
- {
-  "id": "parcel2688",
-  "coords": [
-   49.556205,
-   25.511481
-  ],
-  "checkedAt": "2026-12-18T09:28:55.405209+02:00",
-  "image": "sources/satellite-parcel2688.jpg",
-  "imageryDate": null,
-  "tiles": [
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89404/149647",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89404/149648",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89404/149649",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89405/149647",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89405/149648",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89405/149649",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89406/149647",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89406/149648",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89406/149649",
-    "status": 200
-   }
-  ],
-  "success": true
- },
- {
-  "id": "parcel1095",
-  "coords": [
-   49.517918,
-   25.668761
-  ],
-  "checkedAt": "2026-12-18T09:28:55.759849+02:00",
-  "image": "sources/satellite-parcel1095.jpg",
-  "imageryDate": null,
-  "tiles": [
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89447/149762",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89447/149763",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89447/149764",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89448/149762",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89448/149763",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89448/149764",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89449/149762",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89449/149763",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89449/149764",
-    "status": 200
-   }
-  ],
-  "success": true
- },
- {
-  "id": "marker102",
-  "coords": [
    49.51966348780014,
    25.6419196047383
   ],
-  "checkedAt": "2026-12-18T09:28:56.099365+02:00",
-  "image": "sources/satellite-marker102.jpg",
+  "checkedAt": "2026-12-25T09:12:51.506213+02:00",
+  "image": "sources/satellite-vhai-lesi-34082264.jpg",
   "imageryDate": null,
   "tiles": [
    {
@@ -784,160 +147,13 @@
   "success": true
  },
  {
-  "id": "barvinok",
-  "coords": [
-   49.531061,
-   25.545669
-  ],
-  "checkedAt": "2026-12-18T09:28:56.498273+02:00",
-  "image": "sources/satellite-barvinok.jpg",
-  "imageryDate": null,
-  "tiles": [
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89432/149672",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89432/149673",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89432/149674",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89433/149672",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89433/149673",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89433/149674",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89434/149672",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89434/149673",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89434/149674",
-    "status": 200
-   }
-  ],
-  "success": true
- },
- {
-  "id": "marker-274",
-  "coords": [
-   49.52790676704011,
-   25.545424165636003
-  ],
-  "checkedAt": "2026-12-18T09:32:25.115214+02:00",
-  "image": "sources/satellite-marker-274.jpg",
-  "imageryDate": null,
-  "tiles": [
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89435/149672",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89435/149673",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89435/149674",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89436/149672",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89436/149673",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89436/149674",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89437/149672",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89437/149673",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89437/149674",
-    "status": 200
-   }
-  ],
-  "success": true
- },
- {
-  "id": "marker-49",
-  "coords": [
-   49.53114365,
-   25.50903571
-  ],
-  "checkedAt": "2026-12-18T09:32:25.462363+02:00",
-  "image": "sources/satellite-marker-49.jpg",
-  "imageryDate": null,
-  "tiles": [
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89432/149646",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89432/149647",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89432/149648",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89433/149646",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89433/149647",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89433/149648",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89434/149646",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89434/149647",
-    "status": 200
-   },
-   {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89434/149648",
-    "status": 200
-   }
-  ],
-  "success": true
- },
- {
-  "id": "marker-53",
+  "id": "marker-52",
   "coords": [
    49.54010778,
    25.52641446
   ],
-  "checkedAt": "2026-12-18T09:32:25.829871+02:00",
-  "image": "sources/satellite-marker-53.jpg",
+  "checkedAt": "2026-12-25T09:16:39.815699+02:00",
+  "image": "sources/satellite-marker-52.jpg",
   "imageryDate": null,
   "tiles": [
    {
@@ -980,49 +196,98 @@
   "success": true
  },
  {
-  "id": "marker-47",
+  "id": "marker-63",
   "coords": [
-   49.53807355,
-   25.52004834
+   49.534896500120595,
+   25.523110204053637
   ],
-  "checkedAt": "2026-12-18T09:32:26.122344+02:00",
-  "image": "sources/satellite-marker-47.jpg",
+  "checkedAt": "2026-12-25T09:16:40.165981+02:00",
+  "image": "sources/satellite-marker-63.jpg",
   "imageryDate": null,
   "tiles": [
    {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89424/149654",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89428/149656",
     "status": 200
    },
    {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89424/149655",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89428/149657",
     "status": 200
    },
    {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89424/149656",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89428/149658",
     "status": 200
    },
    {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89425/149654",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89429/149656",
     "status": 200
    },
    {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89425/149655",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89429/149657",
     "status": 200
    },
    {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89425/149656",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89429/149658",
     "status": 200
    },
    {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89426/149654",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89430/149656",
     "status": 200
    },
    {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89426/149655",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89430/149657",
     "status": 200
    },
    {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89426/149656",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89430/149658",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-98",
+  "coords": [
+   49.52033226,
+   25.67835751
+  ],
+  "checkedAt": "2026-12-25T09:16:40.572190+02:00",
+  "image": "sources/satellite-marker-98.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89444/149769",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89444/149770",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89444/149771",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89445/149769",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89445/149770",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89445/149771",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149769",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149770",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149771",
     "status": 200
    }
   ],
@@ -1034,7 +299,7 @@
    49.52110687222932,
    25.678463408652377
   ],
-  "checkedAt": "2026-12-18T09:32:26.543344+02:00",
+  "checkedAt": "2026-12-25T09:16:40.855571+02:00",
   "image": "sources/satellite-marker-99.jpg",
   "imageryDate": null,
   "tiles": [
@@ -1083,7 +348,7 @@
    49.52115628275837,
    25.678992060104832
   ],
-  "checkedAt": "2026-12-18T09:32:26.782354+02:00",
+  "checkedAt": "2026-12-25T09:16:41.063900+02:00",
   "image": "sources/satellite-marker-100.jpg",
   "imageryDate": null,
   "tiles": [
@@ -1127,13 +392,748 @@
   "success": true
  },
  {
-  "id": "marker-159",
+  "id": "marker-115",
+  "coords": [
+   49.516064,
+   25.680239
+  ],
+  "checkedAt": "2026-12-25T09:16:41.394469+02:00",
+  "image": "sources/satellite-marker-115.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89449/149770",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89449/149771",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89449/149772",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89450/149770",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89450/149771",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89450/149772",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89451/149770",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89451/149771",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89451/149772",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-119",
+  "coords": [
+   49.51713472735821,
+   25.67494208171346
+  ],
+  "checkedAt": "2026-12-25T09:16:41.727306+02:00",
+  "image": "sources/satellite-marker-119.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89448/149766",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89448/149767",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89448/149768",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89449/149766",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89449/149767",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89449/149768",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89450/149766",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89450/149767",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89450/149768",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-122",
+  "coords": [
+   49.5219971,
+   25.6673362
+  ],
+  "checkedAt": "2026-12-25T09:16:42.142339+02:00",
+  "image": "sources/satellite-marker-122.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89442/149761",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89442/149762",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89442/149763",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89443/149761",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89443/149762",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89443/149763",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89444/149761",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89444/149762",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89444/149763",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-243",
+  "coords": [
+   49.54164985,
+   25.52631807
+  ],
+  "checkedAt": "2026-12-25T09:16:42.494620+02:00",
+  "image": "sources/satellite-marker-243.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89420/149658",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89420/149659",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89420/149660",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89421/149658",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89421/149659",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89421/149660",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89422/149658",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89422/149659",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89422/149660",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-747",
+  "coords": [
+   49.51817229,
+   25.64586401
+  ],
+  "checkedAt": "2026-12-25T09:16:42.876582+02:00",
+  "image": "sources/satellite-marker-747.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149745",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149746",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149747",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89447/149745",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89447/149746",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89447/149747",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89448/149745",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89448/149746",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89448/149747",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-748",
+  "coords": [
+   49.52795638,
+   25.63254302
+  ],
+  "checkedAt": "2026-12-25T09:16:43.203057+02:00",
+  "image": "sources/satellite-marker-748.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89435/149736",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89435/149737",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89435/149738",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89436/149736",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89436/149737",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89436/149738",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89437/149736",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89437/149737",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89437/149738",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-749",
+  "coords": [
+   49.51890749,
+   25.663202
+  ],
+  "checkedAt": "2026-12-25T09:16:43.540540+02:00",
+  "image": "sources/satellite-marker-749.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149758",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149759",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149760",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89447/149758",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89447/149759",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89447/149760",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89448/149758",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89448/149759",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89448/149760",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-753",
+  "coords": [
+   49.51428583,
+   25.64350281
+  ],
+  "checkedAt": "2026-12-25T09:16:43.937622+02:00",
+  "image": "sources/satellite-marker-753.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89451/149744",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89451/149745",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89451/149746",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89452/149744",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89452/149745",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89452/149746",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89453/149744",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89453/149745",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89453/149746",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-754",
+  "coords": [
+   49.51375365,
+   25.68147482
+  ],
+  "checkedAt": "2026-12-25T09:16:44.288020+02:00",
+  "image": "sources/satellite-marker-754.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89451/149771",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89451/149772",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89451/149773",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89452/149771",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89452/149772",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89452/149773",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89453/149771",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89453/149772",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89453/149773",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-755",
+  "coords": [
+   49.51874663140138,
+   25.664417597133404
+  ],
+  "checkedAt": "2026-12-25T09:16:44.616708+02:00",
+  "image": "sources/satellite-marker-755.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149759",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149760",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149761",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89447/149759",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89447/149760",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89447/149761",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89448/149759",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89448/149760",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89448/149761",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-757",
+  "coords": [
+   49.50921294368107,
+   25.671101565107985
+  ],
+  "checkedAt": "2026-12-25T09:16:44.939175+02:00",
+  "image": "sources/satellite-marker-757.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89456/149764",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89456/149765",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89456/149766",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89457/149764",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89457/149765",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89457/149766",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89458/149764",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89458/149765",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89458/149766",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-758",
+  "coords": [
+   49.509726,
+   25.670944
+  ],
+  "checkedAt": "2026-12-25T09:16:45.168060+02:00",
+  "image": "sources/satellite-marker-758.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89456/149764",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89456/149765",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89456/149766",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89457/149764",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89457/149765",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89457/149766",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89458/149764",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89458/149765",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89458/149766",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-760",
+  "coords": [
+   49.52380956850581,
+   25.618960191212636
+  ],
+  "checkedAt": "2026-12-25T09:16:45.503784+02:00",
+  "image": "sources/satellite-marker-760.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89440/149726",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89440/149727",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89440/149728",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89441/149726",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89441/149727",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89441/149728",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89442/149726",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89442/149727",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89442/149728",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-767",
+  "coords": [
+   49.52003,
+   25.645796
+  ],
+  "checkedAt": "2026-12-25T09:16:45.825809+02:00",
+  "image": "sources/satellite-marker-767.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89444/149745",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89444/149746",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89444/149747",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89445/149745",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89445/149746",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89445/149747",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149745",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149746",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89446/149747",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-780",
+  "coords": [
+   49.51161451,
+   25.6642666
+  ],
+  "checkedAt": "2026-12-25T09:16:46.164370+02:00",
+  "image": "sources/satellite-marker-780.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89454/149759",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89454/149760",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89454/149761",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89455/149759",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89455/149760",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89455/149761",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89456/149759",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89456/149760",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89456/149761",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-164",
   "coords": [
    49.54878499,
    25.61092308
   ],
-  "checkedAt": "2026-12-18T09:32:27.183012+02:00",
-  "image": "sources/satellite-marker-159.jpg",
+  "checkedAt": "2026-12-25T09:16:46.534664+02:00",
+  "image": "sources/satellite-marker-164.jpg",
   "imageryDate": null,
   "tiles": [
    {
@@ -1176,49 +1176,784 @@
   "success": true
  },
  {
-  "id": "marker-157",
+  "id": "marker-793",
   "coords": [
-   49.54800918,
-   25.60353632
+   49.5495264,
+   25.5299482
   ],
-  "checkedAt": "2026-12-18T09:32:27.523256+02:00",
-  "image": "sources/satellite-marker-157.jpg",
+  "checkedAt": "2026-12-25T09:19:39.068715+02:00",
+  "image": "sources/satellite-marker-793.jpg",
   "imageryDate": null,
   "tiles": [
    {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149714",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89411/149661",
     "status": 200
    },
    {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149715",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89411/149662",
     "status": 200
    },
    {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149716",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89411/149663",
     "status": 200
    },
    {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89414/149714",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89412/149661",
     "status": 200
    },
    {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89414/149715",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89412/149662",
     "status": 200
    },
    {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89414/149716",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89412/149663",
     "status": 200
    },
    {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89415/149714",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149661",
     "status": 200
    },
    {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89415/149715",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149662",
     "status": 200
    },
    {
-    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89415/149716",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149663",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-795",
+  "coords": [
+   49.54959279297138,
+   25.529592906827443
+  ],
+  "checkedAt": "2026-12-25T09:19:39.338679+02:00",
+  "image": "sources/satellite-marker-795.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89411/149661",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89411/149662",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89411/149663",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89412/149661",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89412/149662",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89412/149663",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149661",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149662",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149663",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-797",
+  "coords": [
+   49.54768032,
+   25.52773254
+  ],
+  "checkedAt": "2026-12-25T09:19:39.652713+02:00",
+  "image": "sources/satellite-marker-797.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149659",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149660",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149661",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89414/149659",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89414/149660",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89414/149661",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89415/149659",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89415/149660",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89415/149661",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-799",
+  "coords": [
+   49.53869216,
+   25.51988518
+  ],
+  "checkedAt": "2026-12-25T09:19:39.957563+02:00",
+  "image": "sources/satellite-marker-799.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89423/149654",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89423/149655",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89423/149656",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89424/149654",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89424/149655",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89424/149656",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89425/149654",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89425/149655",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89425/149656",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-812",
+  "coords": [
+   49.53751783,
+   25.53556192
+  ],
+  "checkedAt": "2026-12-25T09:19:40.297758+02:00",
+  "image": "sources/satellite-marker-812.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89425/149665",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89425/149666",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89425/149667",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89426/149665",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89426/149666",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89426/149667",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89427/149665",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89427/149666",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89427/149667",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-826",
+  "coords": [
+   49.55778639,
+   25.5091059
+  ],
+  "checkedAt": "2026-12-25T09:19:40.702511+02:00",
+  "image": "sources/satellite-marker-826.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89402/149646",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89402/149647",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89402/149648",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89403/149646",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89403/149647",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89403/149648",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89404/149646",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89404/149647",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89404/149648",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-219",
+  "coords": [
+   49.54797262,
+   25.51578975
+  ],
+  "checkedAt": "2026-12-25T09:19:41.032651+02:00",
+  "image": "sources/satellite-marker-219.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149651",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149652",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149653",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89414/149651",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89414/149652",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89414/149653",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89415/149651",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89415/149652",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89415/149653",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-251",
+  "coords": [
+   49.5109028,
+   25.66714688
+  ],
+  "checkedAt": "2026-12-25T09:19:41.424936+02:00",
+  "image": "sources/satellite-marker-251.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89455/149761",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89455/149762",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89455/149763",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89456/149761",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89456/149762",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89456/149763",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89457/149761",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89457/149762",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89457/149763",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-965",
+  "coords": [
+   49.54950401,
+   25.61127418
+  ],
+  "checkedAt": "2026-12-25T09:19:41.694329+02:00",
+  "image": "sources/satellite-marker-965.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89411/149720",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89411/149721",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89411/149722",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89412/149720",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89412/149721",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89412/149722",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149720",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149721",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89413/149722",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-45",
+  "coords": [
+   49.53807355,
+   25.52004834
+  ],
+  "checkedAt": "2026-12-25T09:27:33.235177+02:00",
+  "image": "sources/satellite-marker-45.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89424/149654",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89424/149655",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89424/149656",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89425/149654",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89425/149655",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89425/149656",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89426/149654",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89426/149655",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89426/149656",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-257",
+  "coords": [
+   49.54172314056859,
+   25.519555345487163
+  ],
+  "checkedAt": "2026-12-25T09:27:33.593574+02:00",
+  "image": "sources/satellite-marker-257.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89420/149653",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89420/149654",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89420/149655",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89421/149653",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89421/149654",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89421/149655",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89422/149653",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89422/149654",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89422/149655",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-264",
+  "coords": [
+   49.5417101,
+   25.519664
+  ],
+  "checkedAt": "2026-12-25T09:27:33.967690+02:00",
+  "image": "sources/satellite-marker-264.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89420/149653",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89420/149654",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89420/149655",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89421/149653",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89421/149654",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89421/149655",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89422/149653",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89422/149654",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89422/149655",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-242",
+  "coords": [
+   49.54186035,
+   25.52122893
+  ],
+  "checkedAt": "2026-12-25T09:27:34.278778+02:00",
+  "image": "sources/satellite-marker-242.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89420/149654",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89420/149655",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89420/149656",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89421/149654",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89421/149655",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89421/149656",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89422/149654",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89422/149655",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89422/149656",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-279",
+  "coords": [
+   49.56417171553045,
+   25.56224322338454
+  ],
+  "checkedAt": "2026-12-25T09:27:34.665545+02:00",
+  "image": "sources/satellite-marker-279.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89395/149684",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89395/149685",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89395/149686",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89396/149684",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89396/149685",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89396/149686",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89397/149684",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89397/149685",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89397/149686",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-220",
+  "coords": [
+   49.589708,
+   25.544322
+  ],
+  "checkedAt": "2026-12-25T09:27:35.080676+02:00",
+  "image": "sources/satellite-marker-220.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89366/149671",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89366/149672",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89366/149673",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89367/149671",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89367/149672",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89367/149673",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89368/149671",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89368/149672",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89368/149673",
+    "status": 200
+   }
+  ],
+  "success": true
+ },
+ {
+  "id": "marker-289",
+  "coords": [
+   49.5643751,
+   25.52074679
+  ],
+  "checkedAt": "2026-12-25T09:27:35.404464+02:00",
+  "image": "sources/satellite-marker-289.jpg",
+  "imageryDate": null,
+  "tiles": [
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89395/149654",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89395/149655",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89395/149656",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89396/149654",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89396/149655",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89396/149656",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89397/149654",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89397/149655",
+    "status": 200
+   },
+   {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/89397/149656",
     "status": 200
    }
   ],
